@@ -1,0 +1,4380 @@
+- id: solana_GA3oYtotvuVY27DcfaTUHSet3v2DAQexVZbvAQPb22ch
+  type: pool
+  attributes:
+    base_token_price_usd: '0.000000428157942351485692169900081690306598209195469'
+    base_token_price_native_currency: '0.00000000211507816378629'
+    quote_token_price_usd: '203.359512147844113794600874929'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000000002115078164'
+    quote_token_price_base_token: '472795765.71764'
+    address: GA3oYtotvuVY27DcfaTUHSet3v2DAQexVZbvAQPb22ch
+    name: BananaGuy / SOL
+    pool_created_at: '2025-08-19T15:45:50Z'
+    fdv_usd: '180914.396114505'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '3.091'
+      m15: '2.875'
+      m30: '4.828'
+      h1: '6.309'
+      h6: '-1.143'
+      h24: '-20.67'
+    transactions:
+      m5:
+        buys: 750
+        sells: 733
+        buyers: 6
+        sellers: 4
+      m15:
+        buys: 2268
+        sells: 2273
+        buyers: 10
+        sellers: 8
+      m30:
+        buys: 4508
+        sells: 4579
+        buyers: 14
+        sellers: 10
+      h1:
+        buys: 9180
+        sells: 9428
+        buyers: 28
+        sellers: 22
+      h6:
+        buys: 56500
+        sells: 57876
+        buyers: 70
+        sellers: 60
+      h24:
+        buys: 221189
+        sells: 220969
+        buyers: 7368
+        sellers: 273
+    volume_usd:
+      m5: '594.3530799788'
+      m15: '1899.3712495153'
+      m30: '3325.6512918075'
+      h1: '8345.131033748'
+      h6: '42195.6895340679'
+      h24: '184702.48997255'
+    reserve_in_usd: '28259.1738'
+  relationships:
+    base_token:
+      data:
+        id: solana_BANANEcQx72LrK5YeCz6xsdKXbS8zgNbkEseUeJ8Torr
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_Fyrdr5ijsZ9R3pFf58GuqQX3XrwT81pEFWY8VxQ7L6w3
+  type: pool
+  attributes:
+    base_token_price_usd: '0.0000406123989594363691537461021934116705742972341016677090167034882'
+    base_token_price_native_currency: '0.000000200311142316669'
+    quote_token_price_usd: '203.697038047299698873767066086914038373182021114'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0000002003111423'
+    quote_token_price_base_token: '4992233.5244792'
+    address: Fyrdr5ijsZ9R3pFf58GuqQX3XrwT81pEFWY8VxQ7L6w3
+    name: IMG / SOL
+    pool_created_at: '2025-08-15T00:38:40Z'
+    fdv_usd: '40607.821133341'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '-0.418'
+      m15: '0.32'
+      m30: '-0.016'
+      h1: '-0.899'
+      h6: '115.626'
+      h24: '765.321'
+    transactions:
+      m5:
+        buys: 1
+        sells: 1
+        buyers: 1
+        sellers: 1
+      m15:
+        buys: 1
+        sells: 4
+        buyers: 1
+        sellers: 4
+      m30:
+        buys: 2
+        sells: 7
+        buyers: 2
+        sellers: 7
+      h1:
+        buys: 9
+        sells: 15
+        buyers: 9
+        sellers: 15
+      h6:
+        buys: 94
+        sells: 73
+        buyers: 45
+        sellers: 53
+      h24:
+        buys: 12124
+        sells: 10005
+        buyers: 3518
+        sellers: 2180
+    volume_usd:
+      m5: '18.5259722608'
+      m15: '22.7012175317'
+      m30: '36.7324110132'
+      h1: '189.291172628'
+      h6: '11338.2800746738'
+      h24: '1767484.11751641'
+    reserve_in_usd: '26066.2137'
+  relationships:
+    base_token:
+      data:
+        id: solana_T3aaDAiAfxZSqHFgyMxbSWRqeZFUDLHXvVAv1ZFpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_EswyQZ6Xe2aCkb7DfCBSmPzj6gerHxLKvmvQthaW1ixm
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00210442648958577676921670393601995763631154968286612402187838326'
+    base_token_price_native_currency: '0.0000103684651561193'
+    quote_token_price_usd: '203.791107207559095344796477336939860254845006822'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00001036846516'
+    quote_token_price_base_token: '96446.2902602143'
+    address: EswyQZ6Xe2aCkb7DfCBSmPzj6gerHxLKvmvQthaW1ixm
+    name: USDUT / SOL
+    pool_created_at: '2025-08-27T13:11:19Z'
+    fdv_usd: '2109590.33393363'
+    market_cap_usd: '2131245.42886875'
+    price_change_percentage:
+      m5: '-3.378'
+      m15: '-4.623'
+      m30: '-7.277'
+      h1: '-6.477'
+      h6: '6.749'
+      h24: '128.049'
+    transactions:
+      m5:
+        buys: 38
+        sells: 14
+        buyers: 29
+        sellers: 13
+      m15:
+        buys: 56
+        sells: 52
+        buyers: 43
+        sellers: 48
+      m30:
+        buys: 169
+        sells: 114
+        buyers: 106
+        sellers: 93
+      h1:
+        buys: 278
+        sells: 218
+        buyers: 172
+        sellers: 160
+      h6:
+        buys: 2747
+        sells: 2157
+        buyers: 1138
+        sellers: 1037
+      h24:
+        buys: 17783
+        sells: 13168
+        buyers: 8566
+        sellers: 7049
+    volume_usd:
+      m5: '5902.6935709505'
+      m15: '9218.6993935345'
+      m30: '28868.8335115947'
+      h1: '49613.996863013'
+      h6: '739306.027750226'
+      h24: '3515497.37905402'
+    reserve_in_usd: '242267.8708'
+  relationships:
+    base_token:
+      data:
+        id: solana_3vz82EWYv8xnc7Cm7qSgERcpMeqw92PcX8PBz88npump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_FAqh648xeeaTqL7du49sztp9nfj5PjRQrfvaMccyd9cz
+  type: pool
+  attributes:
+    base_token_price_usd: '0.0296800516502061616276164111001037734297141155'
+    base_token_price_native_currency: '0.000145834892918073'
+    quote_token_price_usd: '203.521853918057684376037771269'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0001458348929'
+    quote_token_price_base_token: '6857.069525616'
+    address: FAqh648xeeaTqL7du49sztp9nfj5PjRQrfvaMccyd9cz
+    name: PENGU / SOL
+    pool_created_at: '2024-12-17T13:00:27Z'
+    fdv_usd: '2277197182.57814'
+    market_cap_usd: '1865733503.40621'
+    price_change_percentage:
+      m5: '0'
+      m15: '0'
+      m30: '0'
+      h1: '-0.908'
+      h6: '-1.144'
+      h24: '0.522'
+    transactions:
+      m5:
+        buys: 0
+        sells: 0
+        buyers: 0
+        sellers: 0
+      m15:
+        buys: 0
+        sells: 0
+        buyers: 0
+        sellers: 0
+      m30:
+        buys: 0
+        sells: 0
+        buyers: 0
+        sellers: 0
+      h1:
+        buys: 3
+        sells: 13
+        buyers: 3
+        sellers: 11
+      h6:
+        buys: 97
+        sells: 64
+        buyers: 39
+        sellers: 23
+      h24:
+        buys: 683
+        sells: 555
+        buyers: 157
+        sellers: 134
+    volume_usd:
+      m5: '0.0'
+      m15: '0.0'
+      m30: '0.0'
+      h1: '15618.0315667032'
+      h6: '80373.6448687292'
+      h24: '417656.343287648'
+    reserve_in_usd: '8423706.8683'
+  relationships:
+    base_token:
+      data:
+        id: solana_2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: orca
+        type: dex
+- id: solana_8uAAT95mo699fJ6CMpRw28DKfeVudGkonhEgmNPAEmCE
+  type: pool
+  attributes:
+    base_token_price_usd: '0.01061165258337622678041531596773980664579737124159708474231102496'
+    base_token_price_native_currency: '0.0000520141583066404'
+    quote_token_price_usd: '203.625768103530238705165929803701674022273325584'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00005201415831'
+    quote_token_price_base_token: '19225.534595882'
+    address: 8uAAT95mo699fJ6CMpRw28DKfeVudGkonhEgmNPAEmCE
+    name: GOAT / SOL
+    pool_created_at: '2025-08-26T22:24:57Z'
+    fdv_usd: '10611483.3431612'
+    market_cap_usd: '10816245.0899164'
+    price_change_percentage:
+      m5: '-2.773'
+      m15: '0.555'
+      m30: '-0.313'
+      h1: '6.326'
+      h6: '-14.08'
+      h24: '29.348'
+    transactions:
+      m5:
+        buys: 27
+        sells: 25
+        buyers: 22
+        sellers: 23
+      m15:
+        buys: 69
+        sells: 102
+        buyers: 62
+        sellers: 80
+      m30:
+        buys: 128
+        sells: 176
+        buyers: 103
+        sellers: 120
+      h1:
+        buys: 306
+        sells: 412
+        buyers: 205
+        sellers: 246
+      h6:
+        buys: 2626
+        sells: 2253
+        buyers: 980
+        sellers: 1056
+      h24:
+        buys: 15651
+        sells: 14642
+        buyers: 4121
+        sellers: 4243
+    volume_usd:
+      m5: '11754.0380223774'
+      m15: '26183.6418904043'
+      m30: '55930.8351906604'
+      h1: '129087.122742353'
+      h6: '924499.323440245'
+      h24: '6059910.8324649'
+    reserve_in_usd: '577282.2902'
+  relationships:
+    base_token:
+      data:
+        id: solana_GNHW5JetZmW85vAU35KyoDcYoSd3sNWtx5RPMTDJpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_BtGUffMEnxrzdjyC3kKAHjGMpG1UdZiVWXZUaSpUv13C
+  type: pool
+  attributes:
+    base_token_price_usd: '0.002845485893140272632942867492243563509949953114935100366308274'
+    base_token_price_native_currency: '0.0000140467602557203'
+    quote_token_price_usd: '203.778531761854404505955610253383793677122962616'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00001404676026'
+    quote_token_price_base_token: '71190.79288'
+    address: BtGUffMEnxrzdjyC3kKAHjGMpG1UdZiVWXZUaSpUv13C
+    name: Eagle / SOL
+    pool_created_at: '2025-08-29T18:08:39Z'
+    fdv_usd: '2837579.24469839'
+    market_cap_usd: '2773723.11275968'
+    price_change_percentage:
+      m5: '0.05'
+      m15: '-1.557'
+      m30: '4.684'
+      h1: '3.102'
+      h6: '9.309'
+      h24: '-31.844'
+    transactions:
+      m5:
+        buys: 20
+        sells: 13
+        buyers: 15
+        sellers: 12
+      m15:
+        buys: 47
+        sells: 50
+        buyers: 33
+        sellers: 45
+      m30:
+        buys: 130
+        sells: 249
+        buyers: 92
+        sellers: 140
+      h1:
+        buys: 264
+        sells: 388
+        buyers: 166
+        sellers: 221
+      h6:
+        buys: 3537
+        sells: 4013
+        buyers: 1006
+        sellers: 1226
+      h24:
+        buys: 24208
+        sells: 24987
+        buyers: 4241
+        sellers: 5483
+    volume_usd:
+      m5: '5326.0563478656'
+      m15: '12919.8822384589'
+      m30: '32134.6667125054'
+      h1: '73036.5466407952'
+      h6: '1114268.32132347'
+      h24: '6268923.02984906'
+    reserve_in_usd: '269581.1471'
+  relationships:
+    base_token:
+      data:
+        id: solana_4JPyh4ATbE8hfcH7LqhxF3YThsECZm6htmLvMUyrbonk
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_3Cis1aLhcQ5NFPmyFpPnHTxHe79LxUct5A9cE9htE9dZ
+  type: pool
+  attributes:
+    base_token_price_usd: '0.000739988740355640166744337392956645555441158780163075279073802544'
+    base_token_price_native_currency: '0.00000365618839364104'
+    quote_token_price_usd: '203.625768103530238705165929803701674022273325584'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000003656188394'
+    quote_token_price_base_token: '273508.882020202'
+    address: 3Cis1aLhcQ5NFPmyFpPnHTxHe79LxUct5A9cE9htE9dZ
+    name: BNKK / SOL
+    pool_created_at: '2025-08-29T21:00:34Z'
+    fdv_usd: '739984.286813105'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '-3.703'
+      m15: '0.755'
+      m30: '4.136'
+      h1: '-1.332'
+      h6: '14.644'
+      h24: '213.519'
+    transactions:
+      m5:
+        buys: 40
+        sells: 26
+        buyers: 34
+        sellers: 25
+      m15:
+        buys: 98
+        sells: 75
+        buyers: 71
+        sellers: 64
+      m30:
+        buys: 247
+        sells: 192
+        buyers: 149
+        sellers: 121
+      h1:
+        buys: 375
+        sells: 302
+        buyers: 231
+        sellers: 190
+      h6:
+        buys: 4064
+        sells: 3915
+        buyers: 1284
+        sellers: 1324
+      h24:
+        buys: 28526
+        sells: 24894
+        buyers: 5885
+        sellers: 5242
+    volume_usd:
+      m5: '9006.8315179776'
+      m15: '24372.7142166634'
+      m30: '54675.5327699523'
+      h1: '82405.5413988478'
+      h6: '966854.738757531'
+      h24: '6387830.60115256'
+    reserve_in_usd: '116573.6114'
+  relationships:
+    base_token:
+      data:
+        id: solana_AR63Toj41Z77pB3qawF9cHeLKzqmxBNFoZEUu3QHbonk
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_CTs6DiFRT5kaMrS4gWKqrgdSTDcYPdG8geLAQoo7FKSX
+  type: pool
+  attributes:
+    base_token_price_usd: '0.0000927592075784254146863538242472598025148121672572998080830264416'
+    base_token_price_native_currency: '0.000000456002833908469'
+    quote_token_price_usd: '203.778531761854404505955610253383793677122962616'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0000004560028339'
+    quote_token_price_base_token: '2192968.82747164'
+    address: CTs6DiFRT5kaMrS4gWKqrgdSTDcYPdG8geLAQoo7FKSX
+    name: GARFIELD / SOL
+    pool_created_at: '2025-08-30T14:51:07Z'
+    fdv_usd: '92912.99984'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '-5.191'
+      m15: '-4.353'
+      m30: '1.166'
+      h1: '2.92'
+      h6: '-42.869'
+      h24: '-6.966'
+    transactions:
+      m5:
+        buys: 34
+        sells: 76
+        buyers: 33
+        sellers: 54
+      m15:
+        buys: 90
+        sells: 214
+        buyers: 67
+        sellers: 68
+      m30:
+        buys: 186
+        sells: 416
+        buyers: 85
+        sellers: 80
+      h1:
+        buys: 372
+        sells: 851
+        buyers: 120
+        sellers: 114
+      h6:
+        buys: 2647
+        sells: 5061
+        buyers: 601
+        sellers: 565
+      h24:
+        buys: 29566
+        sells: 32583
+        buyers: 13460
+        sellers: 11495
+    volume_usd:
+      m5: '2210.5579655693'
+      m15: '5436.5619141637'
+      m30: '11243.6313534539'
+      h1: '21784.5629163993'
+      h6: '306259.499279659'
+      h24: '6842078.91469156'
+    reserve_in_usd: '41569.7201'
+  relationships:
+    base_token:
+      data:
+        id: solana_4LiLNV1wxfd56dmbeEpkn2AKFqFr9yqy8asSQJUzMdny
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_7sd416qyVZeJgNgHTyVe2pA4BGCu1WRyvS9CvM8MpP2U
+  type: pool
+  attributes:
+    base_token_price_usd: '0.000842514316498839972467453619099702102039923357576568055807509284'
+    base_token_price_native_currency: '0.00000401519761182432'
+    quote_token_price_usd: '203.755312323100772239529221117961921813314201876'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000004015197612'
+    quote_token_price_base_token: '249053.744467049'
+    address: 7sd416qyVZeJgNgHTyVe2pA4BGCu1WRyvS9CvM8MpP2U
+    name: BNKK / SOL
+    pool_created_at: '2025-08-30T20:29:47Z'
+    fdv_usd: '838302.1779'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '5.898'
+      m15: '-8.656'
+      m30: '-0.215'
+      h1: '12.138'
+      h6: '-11.539'
+      h24: '785.608'
+    transactions:
+      m5:
+        buys: 18
+        sells: 9
+        buyers: 16
+        sellers: 9
+      m15:
+        buys: 67
+        sells: 37
+        buyers: 46
+        sellers: 34
+      m30:
+        buys: 167
+        sells: 148
+        buyers: 113
+        sellers: 102
+      h1:
+        buys: 255
+        sells: 243
+        buyers: 153
+        sellers: 148
+      h6:
+        buys: 2275
+        sells: 1778
+        buyers: 1001
+        sellers: 888
+      h24:
+        buys: 17980
+        sells: 14654
+        buyers: 5300
+        sellers: 4472
+    volume_usd:
+      m5: '1188.465721805'
+      m15: '11026.2230659404'
+      m30: '46029.3923631094'
+      h1: '64375.9954428972'
+      h6: '462484.62977949'
+      h24: '4365648.93095775'
+    reserve_in_usd: '112569.5502'
+  relationships:
+    base_token:
+      data:
+        id: solana_BP95AFpABStmiAo5En9a9RXXQoqq5xKSfdaNu2ETbonk
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_BAX9M9a5FVy5cNiewwnuwkVDzhSg9psZnb4fJ9r677tN
+  type: pool
+  attributes:
+    base_token_price_usd: '0.05595540758575103590984360569698829899772506309910830514874518'
+    base_token_price_native_currency: '0.000272716296834603'
+    quote_token_price_usd: '203.573557956476998160646049597724349178834142956'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0002727162968'
+    quote_token_price_base_token: '3666.814237385'
+    address: BAX9M9a5FVy5cNiewwnuwkVDzhSg9psZnb4fJ9r677tN
+    name: USDUC / SOL
+    pool_created_at: '2025-05-18T22:24:23Z'
+    fdv_usd: '55909748.9304973'
+    market_cap_usd: '55656776.9996038'
+    price_change_percentage:
+      m5: '-0.089'
+      m15: '0.983'
+      m30: '1.869'
+      h1: '0.88'
+      h6: '-1.369'
+      h24: '31.474'
+    transactions:
+      m5:
+        buys: 6
+        sells: 18
+        buyers: 6
+        sellers: 15
+      m15:
+        buys: 24
+        sells: 43
+        buyers: 20
+        sellers: 33
+      m30:
+        buys: 63
+        sells: 93
+        buyers: 49
+        sellers: 63
+      h1:
+        buys: 140
+        sells: 141
+        buyers: 88
+        sellers: 99
+      h6:
+        buys: 1654
+        sells: 1166
+        buyers: 635
+        sellers: 526
+      h24:
+        buys: 7483
+        sells: 5723
+        buyers: 1785
+        sellers: 1648
+    volume_usd:
+      m5: '8163.8016505815'
+      m15: '18237.2029201239'
+      m30: '34113.5444138449'
+      h1: '63049.2438452633'
+      h6: '1073171.47937227'
+      h24: '6197898.65251111'
+    reserve_in_usd: '1979404.2863'
+  relationships:
+    base_token:
+      data:
+        id: solana_CB9dDufT3ZuQXqqSfa1c5kY935TEreyBw9XJXxHKpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_92EY1nde8aAEpXYB7QoP411VCKycDhe4SzYRD6z5a4Yo
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00000493386185281850108294033822624375587930585077760469083360379232'
+    base_token_price_native_currency: '0.0000000242149620270872'
+    quote_token_price_usd: '203.759638233086453024163625594111735557657164616'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00000002421496203'
+    quote_token_price_base_token: '41296781.6708276'
+    address: 92EY1nde8aAEpXYB7QoP411VCKycDhe4SzYRD6z5a4Yo
+    name: DORK / SOL
+    pool_created_at: '2025-08-29T05:30:22Z'
+    fdv_usd: '740028.335804753'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '-0.33'
+      m15: '-3.938'
+      m30: '9.873'
+      h1: '2.151'
+      h6: '27.138'
+      h24: '3.699'
+    transactions:
+      m5:
+        buys: 9
+        sells: 7
+        buyers: 9
+        sellers: 7
+      m15:
+        buys: 33
+        sells: 40
+        buyers: 27
+        sellers: 37
+      m30:
+        buys: 101
+        sells: 93
+        buyers: 80
+        sellers: 71
+      h1:
+        buys: 216
+        sells: 156
+        buyers: 139
+        sellers: 119
+      h6:
+        buys: 869
+        sells: 863
+        buyers: 452
+        sellers: 482
+      h24:
+        buys: 7117
+        sells: 6676
+        buyers: 1743
+        sellers: 2154
+    volume_usd:
+      m5: '171.6234115711'
+      m15: '6720.2905543446'
+      m30: '19208.7964311298'
+      h1: '41956.6540257725'
+      h6: '178456.175297591'
+      h24: '1218277.59855096'
+    reserve_in_usd: '130660.9413'
+  relationships:
+    base_token:
+      data:
+        id: solana_A4RfnhcD1hk2QiVUx3TTtR7Af2RkgjvyJMcnogj9bonk
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_9vWVooeqk6udEHyioYr8Lvz6n8VZ45TkgKCtvneEVHCY
+  type: pool
+  attributes:
+    base_token_price_usd: '0.01511579751316653562259673525486559333414920341'
+    base_token_price_native_currency: '0.0000743176487523797'
+    quote_token_price_usd: '203.359512147844113794600874929'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00007431764875'
+    quote_token_price_base_token: '13455.7540071258'
+    address: 9vWVooeqk6udEHyioYr8Lvz6n8VZ45TkgKCtvneEVHCY
+    name: WLFI / SOL
+    pool_created_at: '2024-10-15T23:15:29Z'
+    fdv_usd: '15009470.6110079'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '-0.632'
+      m15: '2.066'
+      m30: '2.907'
+      h1: '2.954'
+      h6: '22.274'
+      h24: '103.129'
+    transactions:
+      m5:
+        buys: 83
+        sells: 50
+        buyers: 75
+        sellers: 33
+      m15:
+        buys: 256
+        sells: 156
+        buyers: 221
+        sellers: 99
+      m30:
+        buys: 449
+        sells: 261
+        buyers: 359
+        sellers: 187
+      h1:
+        buys: 969
+        sells: 605
+        buyers: 795
+        sellers: 479
+      h6:
+        buys: 6738
+        sells: 4178
+        buyers: 3367
+        sellers: 2079
+      h24:
+        buys: 12299
+        sells: 7936
+        buyers: 5305
+        sellers: 3481
+    volume_usd:
+      m5: '11391.7955157295'
+      m15: '110121.678510111'
+      m30: '164851.446861955'
+      h1: '363378.508897492'
+      h6: '2959081.80229808'
+      h24: '5056247.26501648'
+    reserve_in_usd: '1152976.0582'
+  relationships:
+    base_token:
+      data:
+        id: solana_Cq16t8jRSxtQDcPyANothLYemBDkN6SVKjqSDZ99pump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_URqx24yyYxtXXhTbBQnbtPLhtLWYoaDaRxuQuLpNS3S
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00543406754921832794740395775102712846517259083510067152097200528'
+    base_token_price_native_currency: '0.0000263950390367536'
+    quote_token_price_usd: '203.791107207559095344796477336939860254845006822'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00002639503904'
+    quote_token_price_base_token: '37885.9072194421'
+    address: URqx24yyYxtXXhTbBQnbtPLhtLWYoaDaRxuQuLpNS3S
+    name: Cope / SOL
+    pool_created_at: '2025-08-27T19:05:22Z'
+    fdv_usd: '5240989.9559736'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '0.437'
+      m15: '1.362'
+      m30: '-0.645'
+      h1: '-2.204'
+      h6: '-5.81'
+      h24: '-44.731'
+    transactions:
+      m5:
+        buys: 15
+        sells: 20
+        buyers: 13
+        sellers: 20
+      m15:
+        buys: 61
+        sells: 52
+        buyers: 51
+        sellers: 47
+      m30:
+        buys: 130
+        sells: 106
+        buyers: 94
+        sellers: 81
+      h1:
+        buys: 262
+        sells: 230
+        buyers: 158
+        sellers: 167
+      h6:
+        buys: 1688
+        sells: 1625
+        buyers: 777
+        sellers: 860
+      h24:
+        buys: 12992
+        sells: 12370
+        buyers: 3284
+        sellers: 3721
+    volume_usd:
+      m5: '4348.5002491493'
+      m15: '15003.7725946519'
+      m30: '42146.5699500332'
+      h1: '82439.9712057375'
+      h6: '678448.409193207'
+      h24: '5729031.49329172'
+    reserve_in_usd: '391527.9102'
+  relationships:
+    base_token:
+      data:
+        id: solana_DMwbVy48dWVKGe9z1pcVnwF3HLMLrqWdDLfbvx8RchhK
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_3YDNDoPtnLvd45ypQZcwxa4DeC1z26Yf6rC3gPe5b1ZN
+  type: pool
+  attributes:
+    base_token_price_usd: '0.000523086573721206561919825657108591582601143820962268252125994976'
+    base_token_price_native_currency: '0.0000025601993864821'
+    quote_token_price_usd: '203.778531761854404505955610253383793677122962616'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000002560199386'
+    quote_token_price_base_token: '390594.578406674'
+    address: 3YDNDoPtnLvd45ypQZcwxa4DeC1z26Yf6rC3gPe5b1ZN
+    name: HARLOD / SOL
+    pool_created_at: '2025-08-30T06:51:10Z'
+    fdv_usd: '519740.70316451'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '-1.074'
+      m15: '-7.674'
+      m30: '-14.238'
+      h1: '-14.506'
+      h6: '486.683'
+      h24: '87.338'
+    transactions:
+      m5:
+        buys: 20
+        sells: 22
+        buyers: 16
+        sellers: 21
+      m15:
+        buys: 96
+        sells: 79
+        buyers: 72
+        sellers: 64
+      m30:
+        buys: 179
+        sells: 150
+        buyers: 110
+        sellers: 111
+      h1:
+        buys: 615
+        sells: 550
+        buyers: 344
+        sellers: 348
+      h6:
+        buys: 2435
+        sells: 2097
+        buyers: 1142
+        sellers: 939
+      h24:
+        buys: 15509
+        sells: 10787
+        buyers: 3506
+        sellers: 3340
+    volume_usd:
+      m5: '3405.6496680518'
+      m15: '18097.7164412524'
+      m30: '34620.397433266'
+      h1: '135109.939398324'
+      h6: '574195.284881982'
+      h24: '2221360.42856616'
+    reserve_in_usd: '95048.9044'
+  relationships:
+    base_token:
+      data:
+        id: solana_463vBSJt4CurDqEnojG3ykMy3Lf9GQF2hFV27JeZpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_9bA8nLv1fGNf85yoTC8KEhtmrpwWhfDydAQR1VugcRCw
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00027671185113321966839483249124137064980104265056213577008462224'
+    base_token_price_native_currency: '0.00000135658286802574'
+    quote_token_price_usd: '203.625768103530238705165929803701674022273325584'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000001356582868'
+    quote_token_price_base_token: '737146.269180974'
+    address: 9bA8nLv1fGNf85yoTC8KEhtmrpwWhfDydAQR1VugcRCw
+    name: spiritcoin / SOL
+    pool_created_at: '2025-08-29T17:53:23Z'
+    fdv_usd: '276707.761758022'
+    market_cap_usd: '266920.306102512'
+    price_change_percentage:
+      m5: '8.511'
+      m15: '2.352'
+      m30: '-6.21'
+      h1: '-4.86'
+      h6: '24.822'
+      h24: '-47.993'
+    transactions:
+      m5:
+        buys: 20
+        sells: 13
+        buyers: 9
+        sellers: 11
+      m15:
+        buys: 44
+        sells: 30
+        buyers: 23
+        sellers: 27
+      m30:
+        buys: 65
+        sells: 55
+        buyers: 33
+        sellers: 45
+      h1:
+        buys: 136
+        sells: 131
+        buyers: 70
+        sellers: 83
+      h6:
+        buys: 908
+        sells: 753
+        buyers: 384
+        sellers: 412
+      h24:
+        buys: 9096
+        sells: 7463
+        buyers: 2644
+        sellers: 2764
+    volume_usd:
+      m5: '2170.3118249594'
+      m15: '4636.6233831807'
+      m30: '8701.9020989009'
+      h1: '23966.9426250683'
+      h6: '160333.3007627'
+      h24: '1563849.71840385'
+    reserve_in_usd: '72464.0374'
+  relationships:
+    base_token:
+      data:
+        id: solana_K47QHgtCg7Ebdq2PgA4YWkk7Eqw7nf8AKpr9Qncpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_8ujpQXxnnWvRohU2oCe3eaSzoL7paU2uj3fEn4Zp72US
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00878746460072121467981007743849896947138957141763622758036707966'
+    base_token_price_native_currency: '0.0000433515978849469'
+    quote_token_price_usd: '203.759637818794576445477411457936872814289097319'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00004335159788'
+    quote_token_price_base_token: '23067.2004906014'
+    address: 8ujpQXxnnWvRohU2oCe3eaSzoL7paU2uj3fEn4Zp72US
+    name: Ani / SOL
+    pool_created_at: '2025-07-14T10:34:39Z'
+    fdv_usd: '8831864.05917054'
+    market_cap_usd: '8743571.64246752'
+    price_change_percentage:
+      m5: '1.482'
+      m15: '2.955'
+      m30: '2.288'
+      h1: '1.135'
+      h6: '8.531'
+      h24: '0.273'
+    transactions:
+      m5:
+        buys: 12
+        sells: 18
+        buyers: 11
+        sellers: 13
+      m15:
+        buys: 18
+        sells: 27
+        buyers: 15
+        sellers: 19
+      m30:
+        buys: 25
+        sells: 62
+        buyers: 20
+        sellers: 35
+      h1:
+        buys: 61
+        sells: 80
+        buyers: 41
+        sellers: 44
+      h6:
+        buys: 436
+        sells: 607
+        buyers: 239
+        sellers: 216
+      h24:
+        buys: 2267
+        sells: 2031
+        buyers: 694
+        sellers: 606
+    volume_usd:
+      m5: '5353.7513593974'
+      m15: '9783.509234634'
+      m30: '21221.7912167897'
+      h1: '32696.5570268577'
+      h6: '295862.790728641'
+      h24: '797780.044205134'
+    reserve_in_usd: '779906.2539'
+  relationships:
+    base_token:
+      data:
+        id: solana_9tqjeRS1swj36Ee5C1iGiwAxjQJNGAVCzaTLwFY8bonk
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_8dmvfYhRWq8fSsdGXeMg14GQFpW8uxQkzrRm55HFYcFb
+  type: pool
+  attributes:
+    base_token_price_usd: '0.001180900840552422450331270460443124405047126065989412972999329672'
+    base_token_price_native_currency: '0.0000057840616966581'
+    quote_token_price_usd: '203.778531761854404505955610253383793677122962616'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000005784061697'
+    quote_token_price_base_token: '172888.888888889'
+    address: 8dmvfYhRWq8fSsdGXeMg14GQFpW8uxQkzrRm55HFYcFb
+    name: EMULITES / SOL
+    pool_created_at: '2025-08-30T14:35:11Z'
+    fdv_usd: '1178558.306'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '6.15'
+      m15: '20.839'
+      m30: '21.322'
+      h1: '13.524'
+      h6: '267.464'
+      h24: '1334.609'
+    transactions:
+      m5:
+        buys: 110
+        sells: 113
+        buyers: 98
+        sellers: 97
+      m15:
+        buys: 285
+        sells: 280
+        buyers: 211
+        sellers: 202
+      m30:
+        buys: 481
+        sells: 487
+        buyers: 308
+        sellers: 289
+      h1:
+        buys: 1009
+        sells: 964
+        buyers: 557
+        sellers: 505
+      h6:
+        buys: 7965
+        sells: 6862
+        buyers: 2682
+        sellers: 2574
+      h24:
+        buys: 40690
+        sells: 32367
+        buyers: 8973
+        sellers: 7920
+    volume_usd:
+      m5: '38438.550008986'
+      m15: '71500.5353483308'
+      m30: '109898.930855292'
+      h1: '228612.261567697'
+      h6: '1911166.6704684'
+      h24: '6915795.55622005'
+    reserve_in_usd: '152981.5122'
+  relationships:
+    base_token:
+      data:
+        id: solana_B9iPvm8YybydhvMiKAuJuygEKuzspgxdavhFNzzUpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_GaxYCtXfkdW33oiasC7N8fJ7R2xcK7D7enkpns9z389P
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00223721165765916733312498151909142019550505893021332749477773216'
+    base_token_price_native_currency: '0.000010965768156415'
+    quote_token_price_usd: '203.625768103530238705165929803701674022273325584'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00001096576816'
+    quote_token_price_base_token: '91192.88186072'
+    address: GaxYCtXfkdW33oiasC7N8fJ7R2xcK7D7enkpns9z389P
+    name: WHATEVER / SOL
+    pool_created_at: '2025-08-30T01:46:40Z'
+    fdv_usd: '2232863.18230816'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '4.092'
+      m15: '3.722'
+      m30: '7.408'
+      h1: '4.142'
+      h6: '-27.707'
+      h24: '-22.744'
+    transactions:
+      m5:
+        buys: 17
+        sells: 18
+        buyers: 17
+        sellers: 14
+      m15:
+        buys: 50
+        sells: 47
+        buyers: 42
+        sellers: 28
+      m30:
+        buys: 97
+        sells: 109
+        buyers: 69
+        sellers: 67
+      h1:
+        buys: 194
+        sells: 253
+        buyers: 145
+        sellers: 148
+      h6:
+        buys: 1044
+        sells: 1582
+        buyers: 747
+        sellers: 793
+      h24:
+        buys: 5877
+        sells: 7482
+        buyers: 3887
+        sellers: 3413
+    volume_usd:
+      m5: '6420.9833399993'
+      m15: '14649.6602122029'
+      m30: '29137.7872421035'
+      h1: '71094.6918838269'
+      h6: '480372.413143289'
+      h24: '2074953.78329596'
+    reserve_in_usd: '211551.0581'
+  relationships:
+    base_token:
+      data:
+        id: solana_s6nhgeppKdbfockwnrUAA5art6ca4Sa4enN5fNApump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_ENmmCpLFgkHWDw4ZvqD4kkwL4r9fM5RTZ8Te1T4GPMF8
+  type: pool
+  attributes:
+    base_token_price_usd: '0.000163886850213452687614788556770841190676372063494525854986518968'
+    base_token_price_native_currency: '0.000000806496596585151'
+    quote_token_price_usd: '203.625768103530238705165929803701674022273325584'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0000008064965966'
+    quote_token_price_base_token: '1239930.83694857'
+    address: ENmmCpLFgkHWDw4ZvqD4kkwL4r9fM5RTZ8Te1T4GPMF8
+    name: DUSD / SOL
+    pool_created_at: '2025-08-30T18:03:03Z'
+    fdv_usd: '163886.8502'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '-7.916'
+      m15: '-5.817'
+      m30: '9.203'
+      h1: '28.907'
+      h6: '36.767'
+      h24: '97.53'
+    transactions:
+      m5:
+        buys: 18
+        sells: 37
+        buyers: 17
+        sellers: 21
+      m15:
+        buys: 76
+        sells: 80
+        buyers: 53
+        sellers: 51
+      m30:
+        buys: 147
+        sells: 153
+        buyers: 93
+        sellers: 85
+      h1:
+        buys: 302
+        sells: 274
+        buyers: 171
+        sellers: 140
+      h6:
+        buys: 2847
+        sells: 1922
+        buyers: 701
+        sellers: 684
+      h24:
+        buys: 24072
+        sells: 17610
+        buyers: 6165
+        sellers: 5101
+    volume_usd:
+      m5: '2955.4138958821'
+      m15: '11168.1492329988'
+      m30: '20987.3425404742'
+      h1: '49298.2387232889'
+      h6: '349604.808717828'
+      h24: '2924924.15454346'
+    reserve_in_usd: '54506.6067'
+  relationships:
+    base_token:
+      data:
+        id: solana_J13cJvKEhXDSBW7T7Q61xVgNVRThRviDmdmJM1X1pump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_8qBvLqEwkSwGh841gCGW3As5P4F8EG9aNnzaZzXdUMvg
+  type: pool
+  attributes:
+    base_token_price_usd: '0.000031785396066990587113576115571650197392349158986829638581961768'
+    base_token_price_native_currency: '0.00000015581591826233'
+    quote_token_price_usd: '203.570431459460230445252932895365793016922776602'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0000001558159183'
+    quote_token_price_base_token: '6417829.52057832'
+    address: 8qBvLqEwkSwGh841gCGW3As5P4F8EG9aNnzaZzXdUMvg
+    name: FADED / SOL
+    pool_created_at: '2025-08-30T19:43:21Z'
+    fdv_usd: '31785.39607'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '0.708'
+      m15: '8.782'
+      m30: '-6.692'
+      h1: '-5.823'
+      h6: '-76.926'
+      h24: '-61.865'
+    transactions:
+      m5:
+        buys: 7
+        sells: 6
+        buyers: 7
+        sellers: 6
+      m15:
+        buys: 24
+        sells: 22
+        buyers: 20
+        sellers: 15
+      m30:
+        buys: 43
+        sells: 44
+        buyers: 32
+        sellers: 36
+      h1:
+        buys: 60
+        sells: 73
+        buyers: 43
+        sellers: 62
+      h6:
+        buys: 1452
+        sells: 1469
+        buyers: 523
+        sellers: 741
+      h24:
+        buys: 19787
+        sells: 12838
+        buyers: 3721
+        sellers: 3446
+    volume_usd:
+      m5: '409.4788187105'
+      m15: '2129.9274210902'
+      m30: '5811.3851749366'
+      h1: '9380.1745528786'
+      h6: '214344.926908036'
+      h24: '2597614.59822507'
+    reserve_in_usd: '23573.6759'
+  relationships:
+    base_token:
+      data:
+        id: solana_HifTAbsQkGZ5TFbJhYQwFFjHJUmbMsoD9sn7PPibpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_66m6d9BehNL29PhqZtf85Lh9BuuZwU7MEZ7i1G4fwec6
+  type: pool
+  attributes:
+    base_token_price_usd: '0.01328678629094084050738818115164283298075514935147726340297782944'
+    base_token_price_native_currency: '0.0000655840744695995'
+    quote_token_price_usd: '203.625768103530238705165929803701674022273325584'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00006558407447'
+    quote_token_price_base_token: '15247.6040576518'
+    address: 66m6d9BehNL29PhqZtf85Lh9BuuZwU7MEZ7i1G4fwec6
+    name: BITTY / SOL
+    pool_created_at: '2025-07-14T17:27:58Z'
+    fdv_usd: '13278405.6038645'
+    market_cap_usd: '13318774.0950214'
+    price_change_percentage:
+      m5: '-0.303'
+      m15: '1.965'
+      m30: '1.286'
+      h1: '5.391'
+      h6: '1.992'
+      h24: '-12.996'
+    transactions:
+      m5:
+        buys: 4
+        sells: 2
+        buyers: 3
+        sellers: 1
+      m15:
+        buys: 12
+        sells: 12
+        buyers: 10
+        sellers: 11
+      m30:
+        buys: 22
+        sells: 25
+        buyers: 19
+        sellers: 19
+      h1:
+        buys: 65
+        sells: 51
+        buyers: 52
+        sellers: 32
+      h6:
+        buys: 385
+        sells: 323
+        buyers: 219
+        sellers: 197
+      h24:
+        buys: 3174
+        sells: 2505
+        buyers: 1023
+        sellers: 937
+    volume_usd:
+      m5: '875.6135994562'
+      m15: '6471.6210243913'
+      m30: '11497.7910799778'
+      h1: '28395.4202164834'
+      h6: '160692.640565006'
+      h24: '1725366.95873741'
+    reserve_in_usd: '722753.7287'
+  relationships:
+    base_token:
+      data:
+        id: solana_dTzEP9JU2NRDPuWtM32gaVKip2fTHBqjheU1APBpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE
+  type: pool
+  attributes:
+    base_token_price_usd: '203.359512147844113794600874929'
+    base_token_price_native_currency: '1.0'
+    quote_token_price_usd: '0.997860585670850412052433237212958951038421775'
+    quote_token_price_native_currency: '0.00490728430427443'
+    base_token_price_quote_token: '203.778696728'
+    quote_token_price_base_token: '0.004907284304'
+    address: Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE
+    name: SOL / USDC
+    pool_created_at: '2023-07-05T14:34:02Z'
+    fdv_usd: '123764334381.517'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '0.059'
+      m15: '-0.075'
+      m30: '-0.082'
+      h1: '-0.542'
+      h6: '-0.792'
+      h24: '-0.956'
+    transactions:
+      m5:
+        buys: 65
+        sells: 12
+        buyers: 19
+        sellers: 8
+      m15:
+        buys: 165
+        sells: 41
+        buyers: 37
+        sellers: 22
+      m30:
+        buys: 218
+        sells: 149
+        buyers: 47
+        sellers: 35
+      h1:
+        buys: 504
+        sells: 364
+        buyers: 83
+        sellers: 53
+      h6:
+        buys: 3180
+        sells: 3069
+        buyers: 248
+        sellers: 184
+      h24:
+        buys: 18355
+        sells: 15164
+        buyers: 1102
+        sellers: 820
+    volume_usd:
+      m5: '542318.078760715'
+      m15: '1662881.27819249'
+      m30: '3005085.71023152'
+      h1: '7763943.00373536'
+      h6: '45734772.1573786'
+      h24: '226285481.7767'
+    reserve_in_usd: '56248831.3275'
+  relationships:
+    base_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    quote_token:
+      data:
+        id: solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
+        type: token
+    dex:
+      data:
+        id: orca
+        type: dex
+- id: solana_cJgCzQRy5hS9nk2XGWe825eoCgZz5Vbe3zykq2V46xa
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00186629551393369928529445384121535450207702120096999502142353024'
+    base_token_price_native_currency: '0.00000916411510916922'
+    quote_token_price_usd: '203.77853181230837773829428842631223580215434696'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000009164115109'
+    quote_token_price_base_token: '109121.283188536'
+    address: cJgCzQRy5hS9nk2XGWe825eoCgZz5Vbe3zykq2V46xa
+    name: It / SOL
+    pool_created_at: '2025-08-13T12:22:39Z'
+    fdv_usd: '1866608.77878203'
+    market_cap_usd: '1870686.00443766'
+    price_change_percentage:
+      m5: '-1.008'
+      m15: '-0.032'
+      m30: '-2.304'
+      h1: '-2.764'
+      h6: '12.274'
+      h24: '50.894'
+    transactions:
+      m5:
+        buys: 6
+        sells: 2
+        buyers: 4
+        sellers: 2
+      m15:
+        buys: 23
+        sells: 14
+        buyers: 20
+        sellers: 14
+      m30:
+        buys: 32
+        sells: 27
+        buyers: 28
+        sellers: 27
+      h1:
+        buys: 95
+        sells: 80
+        buyers: 69
+        sellers: 75
+      h6:
+        buys: 524
+        sells: 530
+        buyers: 276
+        sellers: 343
+      h24:
+        buys: 12000
+        sells: 8885
+        buyers: 4094
+        sellers: 4023
+    volume_usd:
+      m5: '523.55396088'
+      m15: '881.6720562373'
+      m30: '3254.8246805062'
+      h1: '18198.4633572918'
+      h6: '220386.045351847'
+      h24: '1461616.07100445'
+    reserve_in_usd: '254299.3233'
+  relationships:
+    base_token:
+      data:
+        id: solana_CpdKgsZMtZ54FK5vbyLq5wNyH2uRmSxi8AtEAADipump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_DngSm2E7gffxxc9Pu2kLL134KgoJeqbKYLph7yvcy9D4
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00036747582286071952618347699443638681167123965676784631977765632'
+    base_token_price_native_currency: '0.00000179908930259674'
+    quote_token_price_usd: '203.77853181230837773829428842631223580215434696'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000001799089303'
+    quote_token_price_base_token: '555836.777283171'
+    address: DngSm2E7gffxxc9Pu2kLL134KgoJeqbKYLph7yvcy9D4
+    name: Advance UK / SOL
+    pool_created_at: '2025-08-30T10:12:00Z'
+    fdv_usd: '366340.9411'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '-5.677'
+      m15: '-0.684'
+      m30: '-14.459'
+      h1: '6.263'
+      h6: '-27.71'
+      h24: '341.077'
+    transactions:
+      m5:
+        buys: 29
+        sells: 38
+        buyers: 24
+        sellers: 33
+      m15:
+        buys: 127
+        sells: 106
+        buyers: 101
+        sellers: 81
+      m30:
+        buys: 201
+        sells: 172
+        buyers: 153
+        sellers: 127
+      h1:
+        buys: 510
+        sells: 533
+        buyers: 315
+        sellers: 299
+      h6:
+        buys: 3035
+        sells: 2874
+        buyers: 1237
+        sellers: 1131
+      h24:
+        buys: 27664
+        sells: 21518
+        buyers: 6924
+        sellers: 5594
+    volume_usd:
+      m5: '4550.3609399805'
+      m15: '14917.5358393008'
+      m30: '30736.1349173515'
+      h1: '109535.599067706'
+      h6: '451990.076871686'
+      h24: '4491231.15939932'
+    reserve_in_usd: '81477.4302'
+  relationships:
+    base_token:
+      data:
+        id: solana_DbbNzTsL8yLR3UNxAdmbbzRnP1nxZq5BxmEAixNipump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1
+  type: pool
+  attributes:
+    base_token_price_usd: '0.000022679216160508006388175027610655063185049364'
+    base_token_price_native_currency: '0.000000111424692718176'
+    quote_token_price_usd: '203.516227805588244394563384753'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0000001114246927'
+    quote_token_price_base_token: '8974671.37315135'
+    address: 3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1
+    name: Bonk / SOL
+    pool_created_at: '2023-07-05T14:33:04Z'
+    fdv_usd: '1995665444.12028'
+    market_cap_usd: '1749690927.3154'
+    price_change_percentage:
+      m5: '0'
+      m15: '0'
+      m30: '0.342'
+      h1: '0.514'
+      h6: '0.584'
+      h24: '2.272'
+    transactions:
+      m5:
+        buys: 0
+        sells: 0
+        buyers: 0
+        sellers: 0
+      m15:
+        buys: 0
+        sells: 0
+        buyers: 0
+        sellers: 0
+      m30:
+        buys: 25
+        sells: 0
+        buyers: 19
+        sellers: 0
+      h1:
+        buys: 56
+        sells: 0
+        buyers: 40
+        sellers: 0
+      h6:
+        buys: 173
+        sells: 148
+        buyers: 95
+        sellers: 46
+      h24:
+        buys: 1014
+        sells: 851
+        buyers: 354
+        sellers: 232
+    volume_usd:
+      m5: '0.0'
+      m15: '0.0'
+      m30: '5800.2556158133'
+      h1: '16025.7166904316'
+      h6: '87690.6025804125'
+      h24: '447819.151019059'
+    reserve_in_usd: '1116222.5672'
+  relationships:
+    base_token:
+      data:
+        id: solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: orca
+        type: dex
+- id: solana_3mJn71a1Fkpx94Azz4f1DVMGpVm7K3kcVJED63qF3mjb
+  type: pool
+  attributes:
+    base_token_price_usd: '0.000048494376037298290592365073920464249254297774066051227530782144'
+    base_token_price_native_currency: '0.000000236605666880337'
+    quote_token_price_usd: '203.625768103530238705165929803701674022273325584'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0000002366056669'
+    quote_token_price_base_token: '4226441.45926458'
+    address: 3mJn71a1Fkpx94Azz4f1DVMGpVm7K3kcVJED63qF3mjb
+    name: Cate / SOL
+    pool_created_at: '2025-08-30T19:43:23Z'
+    fdv_usd: '48494.37604'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '-6.131'
+      m15: '-6.196'
+      m30: '-11.771'
+      h1: '-12.84'
+      h6: '-62.944'
+      h24: '-41.502'
+    transactions:
+      m5:
+        buys: 10
+        sells: 19
+        buyers: 9
+        sellers: 17
+      m15:
+        buys: 61
+        sells: 66
+        buyers: 44
+        sellers: 47
+      m30:
+        buys: 118
+        sells: 127
+        buyers: 61
+        sellers: 65
+      h1:
+        buys: 211
+        sells: 225
+        buyers: 93
+        sellers: 104
+      h6:
+        buys: 1934
+        sells: 1755
+        buyers: 570
+        sellers: 647
+      h24:
+        buys: 17783
+        sells: 14783
+        buyers: 4556
+        sellers: 4240
+    volume_usd:
+      m5: '1466.5271060353'
+      m15: '4783.7038490707'
+      m30: '9024.4361686111'
+      h1: '18296.1230238613'
+      h6: '274308.798062344'
+      h24: '3660368.16562846'
+    reserve_in_usd: '29708.1729'
+  relationships:
+    base_token:
+      data:
+        id: solana_6EomZTZ1UozqA5FTvuUqkTDL7U17mauRNMkz6KTFbonk
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_Gy67Q25LVcJ6rQcn8Y8AWgtFktgRUUXALjRXq74oTs1m
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00001772823472354953875326796844546432360635216532661053241815658995'
+    base_token_price_native_currency: '0.0000000879112478656033'
+    quote_token_price_usd: '202.973166373174886268161801573433612844218144127'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00000008791124787'
+    quote_token_price_base_token: '11375108.6951783'
+    address: Gy67Q25LVcJ6rQcn8Y8AWgtFktgRUUXALjRXq74oTs1m
+    name: garage / SOL
+    pool_created_at: '2025-08-30T12:07:44Z'
+    fdv_usd: '17728.23472'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '0'
+      m15: '-0.561'
+      m30: '-4.701'
+      h1: '-37.761'
+      h6: '-46.315'
+      h24: '-78.982'
+    transactions:
+      m5:
+        buys: 0
+        sells: 0
+        buyers: 0
+        sellers: 0
+      m15:
+        buys: 1
+        sells: 2
+        buyers: 1
+        sellers: 2
+      m30:
+        buys: 1
+        sells: 8
+        buyers: 1
+        sellers: 8
+      h1:
+        buys: 12
+        sells: 29
+        buyers: 7
+        sellers: 26
+      h6:
+        buys: 240
+        sells: 232
+        buyers: 103
+        sellers: 148
+      h24:
+        buys: 15849
+        sells: 10708
+        buyers: 2933
+        sellers: 2896
+    volume_usd:
+      m5: '0.0'
+      m15: '46.9409832121'
+      m30: '198.9041919605'
+      h1: '3534.1256184112'
+      h6: '30963.6058409755'
+      h24: '1328010.4863405'
+    reserve_in_usd: '17317.9602'
+  relationships:
+    base_token:
+      data:
+        id: solana_5YPsqW4VN6VFbzCPKZVZ5nAdnzQR4gWbi4HUhA4jpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_EdYAJarHHwyy2yoZb8ubXFdKJEewBJY1AXssTEt4gYkk
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00208342991279472281887882936670540307210271881430981027182146375'
+    base_token_price_native_currency: '0.0000101424618265099'
+    quote_token_price_usd: '203.571807192273280398509823530828812516452583771'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00001014246183'
+    quote_token_price_base_token: '98595.392036502'
+    address: EdYAJarHHwyy2yoZb8ubXFdKJEewBJY1AXssTEt4gYkk
+    name: MEOW / SOL
+    pool_created_at: '2025-06-28T14:45:07Z'
+    fdv_usd: '2079285.29773132'
+    market_cap_usd: '2059984.15048428'
+    price_change_percentage:
+      m5: '0.937'
+      m15: '1.02'
+      m30: '-1.753'
+      h1: '-0.939'
+      h6: '3.872'
+      h24: '-33.534'
+    transactions:
+      m5:
+        buys: 2
+        sells: 2
+        buyers: 2
+        sellers: 2
+      m15:
+        buys: 7
+        sells: 6
+        buyers: 7
+        sellers: 6
+      m30:
+        buys: 14
+        sells: 13
+        buyers: 12
+        sellers: 13
+      h1:
+        buys: 27
+        sells: 18
+        buyers: 25
+        sellers: 18
+      h6:
+        buys: 199
+        sells: 153
+        buyers: 140
+        sellers: 107
+      h24:
+        buys: 3563
+        sells: 2882
+        buyers: 1012
+        sellers: 856
+    volume_usd:
+      m5: '1117.2846226222'
+      m15: '2116.7140611036'
+      m30: '4345.523062429'
+      h1: '5685.8684939827'
+      h6: '66567.9671541383'
+      h24: '1367616.03315054'
+    reserve_in_usd: '206030.6682'
+  relationships:
+    base_token:
+      data:
+        id: solana_7rCrPCf5qTcEAvDC3mH89rjZMetpRDLXZBvqLoPPpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_3mgxf9VVDd82E75bovuAJPS1wYmJoZCAo4MB6zpQDjnv
+  type: pool
+  attributes:
+    base_token_price_usd: '0.01857338971485692311524056507957789458699931101380259336751167872'
+    base_token_price_native_currency: '0.0000916992484790586'
+    quote_token_price_usd: '203.778531761854404505955610253383793677122962616'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00009169924848'
+    quote_token_price_base_token: '10905.2147818678'
+    address: 3mgxf9VVDd82E75bovuAJPS1wYmJoZCAo4MB6zpQDjnv
+    name: SPARK / SOL
+    pool_created_at: '2025-08-05T07:55:41Z'
+    fdv_usd: '18572312.8436713'
+    market_cap_usd: '18758014.4838632'
+    price_change_percentage:
+      m5: '-1.867'
+      m15: '-3.468'
+      m30: '-1.666'
+      h1: '-5.31'
+      h6: '48.258'
+      h24: '58.228'
+    transactions:
+      m5:
+        buys: 14
+        sells: 12
+        buyers: 13
+        sellers: 12
+      m15:
+        buys: 53
+        sells: 60
+        buyers: 49
+        sellers: 58
+      m30:
+        buys: 145
+        sells: 121
+        buyers: 124
+        sellers: 95
+      h1:
+        buys: 395
+        sells: 368
+        buyers: 262
+        sellers: 260
+      h6:
+        buys: 3596
+        sells: 3830
+        buyers: 1385
+        sellers: 1379
+      h24:
+        buys: 5056
+        sells: 5423
+        buyers: 1862
+        sellers: 1891
+    volume_usd:
+      m5: '12723.8252705083'
+      m15: '31201.9027064545'
+      m30: '95927.8212005185'
+      h1: '279986.864297895'
+      h6: '4175347.00879046'
+      h24: '5026648.6846548'
+    reserve_in_usd: '1138382.2969'
+  relationships:
+    base_token:
+      data:
+        id: solana_5zCETicUCJqJ5Z3wbfFPZqtSpHPYqnggs1wX7ZRpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_Ery8Cm1JhZWdzQqMD7erVQy28Z86eD13MeuEPywgXorF
+  type: pool
+  attributes:
+    base_token_price_usd: '0.000847136340076924779566101052778290699518411277964859325309324416'
+    base_token_price_native_currency: '0.00000415107801984991'
+    quote_token_price_usd: '203.756581137697414877781075644982798487424738357'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00000415107802'
+    quote_token_price_base_token: '240901.277985654'
+    address: Ery8Cm1JhZWdzQqMD7erVQy28Z86eD13MeuEPywgXorF
+    name: Colours / SOL
+    pool_created_at: '2025-08-26T06:45:06Z'
+    fdv_usd: '847096.191905502'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '-2.701'
+      m15: '10.322'
+      m30: '17.326'
+      h1: '10.358'
+      h6: '-2.403'
+      h24: '88.681'
+    transactions:
+      m5:
+        buys: 44
+        sells: 18
+        buyers: 31
+        sellers: 14
+      m15:
+        buys: 139
+        sells: 88
+        buyers: 101
+        sellers: 65
+      m30:
+        buys: 182
+        sells: 122
+        buyers: 131
+        sellers: 87
+      h1:
+        buys: 228
+        sells: 168
+        buyers: 162
+        sellers: 121
+      h6:
+        buys: 1267
+        sells: 1186
+        buyers: 607
+        sellers: 580
+      h24:
+        buys: 9179
+        sells: 8333
+        buyers: 2693
+        sellers: 2660
+    volume_usd:
+      m5: '15911.8679106968'
+      m15: '52573.322782641'
+      m30: '69887.2524930069'
+      h1: '81168.4740700199'
+      h6: '404441.174820627'
+      h24: '3296541.76370433'
+    reserve_in_usd: '161967.8028'
+  relationships:
+    base_token:
+      data:
+        id: solana_9uDHmr4h2R6h6mTdhdzXGsT6abRMfx8N3rQxRB2Fpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_8rQJW2SECYDF4RufnbdZ5jBD5uuJNyLV8B9rARMWUoSC
+  type: pool
+  attributes:
+    base_token_price_usd: '0.001406696849365999422498211758434947617792114392798981576007510016'
+    base_token_price_native_currency: '0.00000690824576116902'
+    quote_token_price_usd: '203.625768103530238705165929803701674022273325584'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000006908245761'
+    quote_token_price_base_token: '144754.549066705'
+    address: 8rQJW2SECYDF4RufnbdZ5jBD5uuJNyLV8B9rARMWUoSC
+    name: USAi / SOL
+    pool_created_at: '2025-08-30T00:53:07Z'
+    fdv_usd: '1406695.27585458'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '-0.179'
+      m15: '6.467'
+      m30: '6.282'
+      h1: '16.362'
+      h6: '10.926'
+      h24: '27.847'
+    transactions:
+      m5:
+        buys: 16
+        sells: 9
+        buyers: 14
+        sellers: 9
+      m15:
+        buys: 45
+        sells: 39
+        buyers: 34
+        sellers: 35
+      m30:
+        buys: 89
+        sells: 61
+        buyers: 59
+        sellers: 56
+      h1:
+        buys: 134
+        sells: 96
+        buyers: 93
+        sellers: 87
+      h6:
+        buys: 892
+        sells: 726
+        buyers: 491
+        sellers: 501
+      h24:
+        buys: 6786
+        sells: 5267
+        buyers: 2757
+        sellers: 2672
+    volume_usd:
+      m5: '2316.8937408524'
+      m15: '25411.3374268409'
+      m30: '40947.403794061'
+      h1: '52306.2969209773'
+      h6: '315970.251052923'
+      h24: '2172049.11499372'
+    reserve_in_usd: '148831.1938'
+  relationships:
+    base_token:
+      data:
+        id: solana_FMpA3eQbHFEPkkb9EYkLAddfs8TXZfz1Xq6Kqkowdaos
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: meteora-damm-v2
+        type: dex
+- id: solana_8cSk9FW4iddvCyeN7LoURGg4CDnLDS2DU47YDCrWM41N
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00076347135368548850041889113970359714152242577564159981409128382'
+    base_token_price_native_currency: '0.00000381051354696048'
+    quote_token_price_usd: '203.794989843699336078352807500105980518367429452'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000003810513547'
+    quote_token_price_base_token: '262431.818618692'
+    address: 8cSk9FW4iddvCyeN7LoURGg4CDnLDS2DU47YDCrWM41N
+    name: LAD / SOL
+    pool_created_at: '2025-08-31T01:37:33Z'
+    fdv_usd: '735499.183416884'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '5.781'
+      m15: '10.947'
+      m30: '27.544'
+      h1: '18.123'
+      h6: '766.807'
+      h24: '766.807'
+    transactions:
+      m5:
+        buys: 145
+        sells: 110
+        buyers: 105
+        sellers: 91
+      m15:
+        buys: 370
+        sells: 253
+        buyers: 233
+        sellers: 185
+      m30:
+        buys: 762
+        sells: 472
+        buyers: 397
+        sellers: 297
+      h1:
+        buys: 1434
+        sells: 967
+        buyers: 686
+        sellers: 524
+      h6:
+        buys: 18432
+        sells: 12578
+        buyers: 4477
+        sellers: 3634
+      h24:
+        buys: 18432
+        sells: 12578
+        buyers: 4477
+        sellers: 3634
+    volume_usd:
+      m5: '24052.1202979179'
+      m15: '53853.6529334463'
+      m30: '112578.355960993'
+      h1: '224154.316688689'
+      h6: '2580419.39505474'
+      h24: '2580419.39505474'
+    reserve_in_usd: '111293.8909'
+  relationships:
+    base_token:
+      data:
+        id: solana_H57gd4TRhsmhg5brTe2bygibAKp2btwS1uEStoUrpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_9qppy1KXRTFEeWkFaysYHD7eu9GLg5pGXdLkdL51p7EX
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00285402309803433226119070789419997531517383732504744191657348715'
+    base_token_price_native_currency: '0.0000134507398613748'
+    quote_token_price_usd: '203.794989807228673550925573721696139721914471215'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00001345073986'
+    quote_token_price_base_token: '74345.3527691517'
+    address: 9qppy1KXRTFEeWkFaysYHD7eu9GLg5pGXdLkdL51p7EX
+    name: DEBT / SOL
+    pool_created_at: '2025-07-23T23:41:25Z'
+    fdv_usd: '2785330.21971635'
+    market_cap_usd: '2886908.2637141'
+    price_change_percentage:
+      m5: '-9.31'
+      m15: '-9.903'
+      m30: '-10.909'
+      h1: '-16.771'
+      h6: '-32.161'
+      h24: '-37.876'
+    transactions:
+      m5:
+        buys: 33
+        sells: 26
+        buyers: 24
+        sellers: 23
+      m15:
+        buys: 82
+        sells: 100
+        buyers: 65
+        sellers: 57
+      m30:
+        buys: 181
+        sells: 156
+        buyers: 110
+        sellers: 71
+      h1:
+        buys: 252
+        sells: 184
+        buyers: 130
+        sellers: 93
+      h6:
+        buys: 642
+        sells: 489
+        buyers: 250
+        sellers: 232
+      h24:
+        buys: 4274
+        sells: 3619
+        buyers: 883
+        sellers: 1030
+    volume_usd:
+      m5: '7423.69644616'
+      m15: '18443.3122834856'
+      m30: '30386.998532443'
+      h1: '46403.0975455097'
+      h6: '154475.661654332'
+      h24: '1069651.31541842'
+    reserve_in_usd: '202646.676'
+  relationships:
+    base_token:
+      data:
+        id: solana_vLieQF5eDqUuuk8RzRaqgAHkXr7bSEBZaWk9Zfibonk
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_HQtEXUxNh3Hb3BgQpqW4XCq3fcHr5JYiGABu61Fg82No
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00586689855590661953800932464258363102986159547592518879259073312'
+    base_token_price_native_currency: '0.0000287370238527268'
+    quote_token_price_usd: '203.625768103530238705165929803701674022273325584'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00002873702385'
+    quote_token_price_base_token: '34798.3147150122'
+    address: HQtEXUxNh3Hb3BgQpqW4XCq3fcHr5JYiGABu61Fg82No
+    name: MROCKS / SOL
+    pool_created_at: '2025-05-24T00:28:47Z'
+    fdv_usd: '5843133.14621653'
+    market_cap_usd: '5556324.78292558'
+    price_change_percentage:
+      m5: '-5.203'
+      m15: '-7.136'
+      m30: '-3.147'
+      h1: '2.214'
+      h6: '11.92'
+      h24: '198.255'
+    transactions:
+      m5:
+        buys: 82
+        sells: 39
+        buyers: 65
+        sellers: 38
+      m15:
+        buys: 150
+        sells: 96
+        buyers: 101
+        sellers: 90
+      m30:
+        buys: 254
+        sells: 179
+        buyers: 147
+        sellers: 159
+      h1:
+        buys: 2891
+        sells: 354
+        buyers: 2652
+        sellers: 301
+      h6:
+        buys: 44713
+        sells: 4095
+        buyers: 40852
+        sellers: 1533
+      h24:
+        buys: 89523
+        sells: 10496
+        buyers: 78767
+        sellers: 2280
+    volume_usd:
+      m5: '9561.2898265089'
+      m15: '12109.3895520255'
+      m30: '17954.9951062026'
+      h1: '82331.2385807468'
+      h6: '391707.966844215'
+      h24: '987741.700473126'
+    reserve_in_usd: '188381.6508'
+  relationships:
+    base_token:
+      data:
+        id: solana_moon3CP11XLvrAxUPBnPtueDEJvmjqAyZwPuq7wBC1y
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: meteora
+        type: dex
+- id: solana_HJtdALk2oebbBJibixu6aFCoKUjQFUZjKDFvjoYZPxUa
+  type: pool
+  attributes:
+    base_token_price_usd: '0.006025516170146055108694885449851005482689120786145605933893092'
+    base_token_price_native_currency: '0.0000296639556678242'
+    quote_token_price_usd: '203.625768103530238705165929803701674022273325584'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00002966395567'
+    quote_token_price_base_token: '33710.9457416253'
+    address: HJtdALk2oebbBJibixu6aFCoKUjQFUZjKDFvjoYZPxUa
+    name: CLIPPY / SOL
+    pool_created_at: '2025-08-08T02:25:54Z'
+    fdv_usd: '6025367.95972462'
+    market_cap_usd: '6023630.14604647'
+    price_change_percentage:
+      m5: '0.021'
+      m15: '3.763'
+      m30: '1.163'
+      h1: '-1.904'
+      h6: '26.317'
+      h24: '15.9'
+    transactions:
+      m5:
+        buys: 11
+        sells: 25
+        buyers: 8
+        sellers: 20
+      m15:
+        buys: 31
+        sells: 49
+        buyers: 26
+        sellers: 42
+      m30:
+        buys: 73
+        sells: 63
+        buyers: 46
+        sellers: 52
+      h1:
+        buys: 168
+        sells: 128
+        buyers: 101
+        sellers: 98
+      h6:
+        buys: 954
+        sells: 961
+        buyers: 417
+        sellers: 459
+      h24:
+        buys: 3371
+        sells: 3247
+        buyers: 1255
+        sellers: 1250
+    volume_usd:
+      m5: '14481.1013962154'
+      m15: '25221.5505255865'
+      m30: '32592.5125423175'
+      h1: '58687.8054735815'
+      h6: '504731.758014114'
+      h24: '1339985.48966312'
+    reserve_in_usd: '537406.2519'
+  relationships:
+    base_token:
+      data:
+        id: solana_7eMJmn1bYWSQEwxAX7CyngBzGNGu1cT582asKxxRpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama
+  type: pool
+  attributes:
+    base_token_price_usd: '0.144706835649138859705572420820336713362582554404598930861896829'
+    base_token_price_native_currency: '0.000714099572348911'
+    quote_token_price_usd: '203.729965674892145104042323864322307289337982222'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0007140995723'
+    quote_token_price_base_token: '1400.364933297'
+    address: 4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama
+    name: TROLL / SOL
+    pool_created_at: '2025-04-20T18:30:26Z'
+    fdv_usd: '144554101.433079'
+    market_cap_usd: '145043163.787932'
+    price_change_percentage:
+      m5: '-0.29'
+      m15: '-0.239'
+      m30: '-1.069'
+      h1: '-0.628'
+      h6: '-2.271'
+      h24: '1.239'
+    transactions:
+      m5:
+        buys: 6
+        sells: 2
+        buyers: 6
+        sellers: 2
+      m15:
+        buys: 17
+        sells: 8
+        buyers: 12
+        sellers: 8
+      m30:
+        buys: 35
+        sells: 23
+        buyers: 29
+        sellers: 21
+      h1:
+        buys: 56
+        sells: 50
+        buyers: 48
+        sellers: 44
+      h6:
+        buys: 406
+        sells: 414
+        buyers: 248
+        sellers: 238
+      h24:
+        buys: 2731
+        sells: 1846
+        buyers: 1160
+        sellers: 842
+    volume_usd:
+      m5: '2988.1087119424'
+      m15: '10738.130304007'
+      m30: '23608.1366499315'
+      h1: '48007.6623111192'
+      h6: '729577.406662644'
+      h24: '3522603.16874475'
+    reserve_in_usd: '5160095.0828'
+  relationships:
+    base_token:
+      data:
+        id: solana_5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_72uUes3sWRjrGoSwxJVcAiXGiLpMac8FP8nWsz7s7jRi
+  type: pool
+  attributes:
+    base_token_price_usd: '0.000588032210701518945441101935856718354156819750595149602940360844'
+    base_token_price_native_currency: '0.00000290264458480537'
+    quote_token_price_usd: '203.571647627415495485160218172816017086671890306'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000002902644585'
+    quote_token_price_base_token: '344513.415536561'
+    address: 72uUes3sWRjrGoSwxJVcAiXGiLpMac8FP8nWsz7s7jRi
+    name: BUTTPLUG / SOL
+    pool_created_at: '2025-08-23T01:41:27Z'
+    fdv_usd: '588009.970955645'
+    market_cap_usd: '586627.01786177'
+    price_change_percentage:
+      m5: '1.047'
+      m15: '-0.656'
+      m30: '-3.898'
+      h1: '-8.083'
+      h6: '-20.453'
+      h24: '86.767'
+    transactions:
+      m5:
+        buys: 3
+        sells: 4
+        buyers: 3
+        sellers: 3
+      m15:
+        buys: 10
+        sells: 18
+        buyers: 8
+        sellers: 15
+      m30:
+        buys: 24
+        sells: 29
+        buyers: 17
+        sellers: 24
+      h1:
+        buys: 50
+        sells: 71
+        buyers: 34
+        sellers: 50
+      h6:
+        buys: 1169
+        sells: 1098
+        buyers: 501
+        sellers: 523
+      h24:
+        buys: 4494
+        sells: 3766
+        buyers: 1413
+        sellers: 1225
+    volume_usd:
+      m5: '541.1609629681'
+      m15: '3606.3886920529'
+      m30: '7116.7702040183'
+      h1: '13709.6090135965'
+      h6: '255618.895784003'
+      h24: '1048950.8711594'
+    reserve_in_usd: '142655.4399'
+  relationships:
+    base_token:
+      data:
+        id: solana_2ZqgkCpvXjzB4NstzBUPSrsYrrbziUv5mC9CsxSQZryG
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_UKSPrYDU4veB4cAfV9HkzNg9gNP1jsoch8oySMG9tcJ
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00227676544183096964566563498492998426944552980787594858055075104'
+    base_token_price_native_currency: '0.0000111713722997098'
+    quote_token_price_usd: '203.625768103530238705165929803701674022273325584'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0000111713723'
+    quote_token_price_base_token: '89514.517390668'
+    address: UKSPrYDU4veB4cAfV9HkzNg9gNP1jsoch8oySMG9tcJ
+    name: FARTLESS / SOL
+    pool_created_at: '2025-08-03T06:45:39Z'
+    fdv_usd: '2276492.80420494'
+    market_cap_usd: '2264612.6140027'
+    price_change_percentage:
+      m5: '0.93'
+      m15: '2.83'
+      m30: '8.778'
+      h1: '11.267'
+      h6: '15.401'
+      h24: '-7.755'
+    transactions:
+      m5:
+        buys: 4
+        sells: 5
+        buyers: 3
+        sellers: 5
+      m15:
+        buys: 26
+        sells: 29
+        buyers: 16
+        sellers: 27
+      m30:
+        buys: 48
+        sells: 53
+        buyers: 34
+        sellers: 45
+      h1:
+        buys: 123
+        sells: 141
+        buyers: 85
+        sellers: 92
+      h6:
+        buys: 468
+        sells: 446
+        buyers: 275
+        sellers: 270
+      h24:
+        buys: 3027
+        sells: 2723
+        buyers: 1030
+        sellers: 974
+    volume_usd:
+      m5: '489.235870002'
+      m15: '9400.4961996017'
+      m30: '17646.9929835222'
+      h1: '47763.6917516131'
+      h6: '158070.121708901'
+      h24: '698392.903029677'
+    reserve_in_usd: '294963.6341'
+  relationships:
+    base_token:
+      data:
+        id: solana_FyrBf5xKg5EwKZ9pHvSpJeLLuCWBicTpm3VvZcsibonk
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_97W1QXbAz7uLnYUwkvBGqxc44ASsSHFHpo7APzKm5kBu
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00004559462562275329226928794412785799000773872563835042672'
+    base_token_price_native_currency: '0.000000223987801468593'
+    quote_token_price_usd: '203.625768103530238705165929803701674022273325584'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0000002239878015'
+    quote_token_price_base_token: '4464528.84238974'
+    address: 97W1QXbAz7uLnYUwkvBGqxc44ASsSHFHpo7APzKm5kBu
+    name: Youtu / SOL
+    pool_created_at: '2025-08-30T21:42:43Z'
+    fdv_usd: '45633.0271'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '-0.021'
+      m15: '-3.651'
+      m30: '-13.35'
+      h1: '-15.934'
+      h6: '-68.266'
+      h24: '-44.282'
+    transactions:
+      m5:
+        buys: 1
+        sells: 5
+        buyers: 1
+        sellers: 5
+      m15:
+        buys: 10
+        sells: 21
+        buyers: 10
+        sellers: 21
+      m30:
+        buys: 16
+        sells: 36
+        buyers: 14
+        sellers: 36
+      h1:
+        buys: 55
+        sells: 72
+        buyers: 33
+        sellers: 66
+      h6:
+        buys: 2011
+        sells: 1484
+        buyers: 477
+        sellers: 649
+      h24:
+        buys: 16260
+        sells: 10703
+        buyers: 3533
+        sellers: 3166
+    volume_usd:
+      m5: '10.7208715694'
+      m15: '883.8451199812'
+      m30: '2062.370354296'
+      h1: '6628.8831557131'
+      h6: '160064.890782252'
+      h24: '1967790.57668326'
+    reserve_in_usd: '28002.7245'
+  relationships:
+    base_token:
+      data:
+        id: solana_8BhfBEo8Ky8UgmK9TiWhuGAvqaJmnTujDAYVkNPqpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_4xxM4cdb6MEsCxM52xvYqkNbzvdeWWsPDZrBcTqVGUar
+  type: pool
+  attributes:
+    base_token_price_usd: '0.01127935684155723806179054032659475524310765524'
+    base_token_price_native_currency: '0.0000551881530817081'
+    quote_token_price_usd: '203.359512147844113794600874929'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00005518815308'
+    quote_token_price_base_token: '18119.8308723878'
+    address: 4xxM4cdb6MEsCxM52xvYqkNbzvdeWWsPDZrBcTqVGUar
+    name: GIGA / SOL
+    pool_created_at: '2024-01-04T22:40:41Z'
+    fdv_usd: '108322708.655077'
+    market_cap_usd: '108300522.22411'
+    price_change_percentage:
+      m5: '0.052'
+      m15: '0.043'
+      m30: '0.038'
+      h1: '0.281'
+      h6: '-1.032'
+      h24: '-0.597'
+    transactions:
+      m5:
+        buys: 1510
+        sells: 1170
+        buyers: 14
+        sellers: 17
+      m15:
+        buys: 4616
+        sells: 3584
+        buyers: 20
+        sellers: 20
+      m30:
+        buys: 9305
+        sells: 7229
+        buyers: 25
+        sellers: 23
+      h1:
+        buys: 18260
+        sells: 14124
+        buyers: 41
+        sellers: 28
+      h6:
+        buys: 91209
+        sells: 70889
+        buyers: 103
+        sellers: 94
+      h24:
+        buys: 258597
+        sells: 200071
+        buyers: 289
+        sellers: 275
+    volume_usd:
+      m5: '681.5877888057'
+      m15: '3255.6849193354'
+      m30: '7381.5149343977'
+      h1: '13241.2846857347'
+      h6: '94213.0602755224'
+      h24: '404773.928674569'
+    reserve_in_usd: '4231736.6113'
+  relationships:
+    base_token:
+      data:
+        id: solana_63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_9fmdkQipJK2teeUv53BMDXi52uRLbrEvV38K8GBNkiM7
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00572380358225420998409707580931313267078090387'
+    base_token_price_native_currency: '0.0000280402688041577'
+    quote_token_price_usd: '203.359512147844113794600874929'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0000280402688'
+    quote_token_price_base_token: '35662.9962067883'
+    address: 9fmdkQipJK2teeUv53BMDXi52uRLbrEvV38K8GBNkiM7
+    name: pwease / SOL
+    pool_created_at: '2025-03-02T22:01:11Z'
+    fdv_usd: '5698079.21633446'
+    market_cap_usd: '5698080.34312179'
+    price_change_percentage:
+      m5: '0'
+      m15: '0.119'
+      m30: '-0.187'
+      h1: '-0.791'
+      h6: '6.771'
+      h24: '-6.302'
+    transactions:
+      m5:
+        buys: 0
+        sells: 1
+        buyers: 0
+        sellers: 1
+      m15:
+        buys: 2
+        sells: 5
+        buyers: 2
+        sellers: 4
+      m30:
+        buys: 4
+        sells: 8
+        buyers: 3
+        sellers: 6
+      h1:
+        buys: 19
+        sells: 20
+        buyers: 8
+        sellers: 17
+      h6:
+        buys: 261
+        sells: 368
+        buyers: 161
+        sellers: 184
+      h24:
+        buys: 4300
+        sells: 3768
+        buyers: 1320
+        sellers: 1224
+    volume_usd:
+      m5: '45.088797891'
+      m15: '1902.3303845398'
+      m30: '2689.479148217'
+      h1: '5994.7429519265'
+      h6: '165507.043177148'
+      h24: '2222685.5797998'
+    reserve_in_usd: '1286636.3423'
+  relationships:
+    base_token:
+      data:
+        id: solana_CniPCE4b3s8gSUPhUiyMjXnytrEqUrMfSsnbBjLCpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_GtpsrTHYnfFVm3qkPJtyKVwQLpXT7p2MRy9bp5hYeJnQ
+  type: pool
+  attributes:
+    base_token_price_usd: '0.0000226287886854176568269449532054588315276298327'
+    base_token_price_native_currency: '0.000000111436893288788'
+    quote_token_price_usd: '203.359512147844113794600874929'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0000001114368933'
+    quote_token_price_base_token: '8973688.78912037'
+    address: GtpsrTHYnfFVm3qkPJtyKVwQLpXT7p2MRy9bp5hYeJnQ
+    name: Bonk / SOL
+    pool_created_at: '2025-07-03T10:03:49Z'
+    fdv_usd: '1990578582.83375'
+    market_cap_usd: '1749690927.3154'
+    price_change_percentage:
+      m5: '0.205'
+      m15: '-0.043'
+      m30: '0.264'
+      h1: '0.303'
+      h6: '0.039'
+      h24: '1.915'
+    transactions:
+      m5:
+        buys: 22
+        sells: 8
+        buyers: 22
+        sellers: 7
+      m15:
+        buys: 40
+        sells: 23
+        buyers: 38
+        sellers: 15
+      m30:
+        buys: 133
+        sells: 127
+        buyers: 106
+        sellers: 77
+      h1:
+        buys: 213
+        sells: 243
+        buyers: 154
+        sellers: 157
+      h6:
+        buys: 1568
+        sells: 1614
+        buyers: 831
+        sellers: 792
+      h24:
+        buys: 8612
+        sells: 8469
+        buyers: 3187
+        sellers: 3187
+    volume_usd:
+      m5: '2980.6540999248'
+      m15: '7674.0883578542'
+      m30: '33585.5316092122'
+      h1: '52865.9953554447'
+      h6: '309860.464622'
+      h24: '1518105.95184848'
+    reserve_in_usd: '352034.6057'
+  relationships:
+    base_token:
+      data:
+        id: solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pancakeswap-v3-solana
+        type: dex
+- id: solana_9d9mb8kooFfaD3SctgZtkxQypkshx6ezhbKio89ixyy2
+  type: pool
+  attributes:
+    base_token_price_usd: '8.37865643218236719114196084741188179451575990600782234267770615'
+    base_token_price_native_currency: '0.0411571162999325'
+    quote_token_price_usd: '0.99999278886137583662544945093385826504354188563821511264706022'
+    quote_token_price_native_currency: '0.00489783904467646'
+    base_token_price_quote_token: '8.4031173594'
+    quote_token_price_base_token: '0.1190034552'
+    address: 9d9mb8kooFfaD3SctgZtkxQypkshx6ezhbKio89ixyy2
+    name: TRUMP / USDC
+    pool_created_at: '2025-01-18T10:39:31Z'
+    fdv_usd: '8378650622.2673'
+    market_cap_usd: '1675731060.98934'
+    price_change_percentage:
+      m5: '0'
+      m15: '0'
+      m30: '0'
+      h1: '-0.02'
+      h6: '-0.292'
+      h24: '0.203'
+    transactions:
+      m5:
+        buys: 0
+        sells: 0
+        buyers: 0
+        sellers: 0
+      m15:
+        buys: 0
+        sells: 0
+        buyers: 0
+        sellers: 0
+      m30:
+        buys: 0
+        sells: 0
+        buyers: 0
+        sellers: 0
+      h1:
+        buys: 7
+        sells: 5
+        buyers: 6
+        sellers: 5
+      h6:
+        buys: 174
+        sells: 305
+        buyers: 42
+        sellers: 77
+      h24:
+        buys: 690
+        sells: 609
+        buyers: 99
+        sellers: 131
+    volume_usd:
+      m5: '0.0'
+      m15: '0.0'
+      m30: '0.0'
+      h1: '8.9708470224'
+      h6: '3035330.92284186'
+      h24: '10127953.5159947'
+    reserve_in_usd: '330503771.8307'
+  relationships:
+    base_token:
+      data:
+        id: solana_6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN
+        type: token
+    quote_token:
+      data:
+        id: solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
+        type: token
+    dex:
+      data:
+        id: meteora
+        type: dex
+- id: solana_dgRN68xUqNyZAEArZnsMoAeoSdWJyx52H3kcUDyWUKJ
+  type: pool
+  attributes:
+    base_token_price_usd: '0.000848025605472330057203845082481319576339352387064892439567730936'
+    base_token_price_native_currency: '0.00000414146681818766'
+    quote_token_price_usd: '203.759638233086453024163625594111735557657164616'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000004141466818'
+    quote_token_price_base_token: '241460.343376023'
+    address: dgRN68xUqNyZAEArZnsMoAeoSdWJyx52H3kcUDyWUKJ
+    name: BRAVEHEART / SOL
+    pool_created_at: '2025-08-26T11:24:09Z'
+    fdv_usd: '843724.517790845'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '5.574'
+      m15: '3.972'
+      m30: '2.929'
+      h1: '5.68'
+      h6: '35.7'
+      h24: '43.751'
+    transactions:
+      m5:
+        buys: 12
+        sells: 20
+        buyers: 8
+        sellers: 18
+      m15:
+        buys: 40
+        sells: 52
+        buyers: 34
+        sellers: 42
+      m30:
+        buys: 78
+        sells: 85
+        buyers: 64
+        sellers: 62
+      h1:
+        buys: 158
+        sells: 161
+        buyers: 114
+        sellers: 109
+      h6:
+        buys: 1044
+        sells: 922
+        buyers: 479
+        sellers: 424
+      h24:
+        buys: 4409
+        sells: 3928
+        buyers: 1293
+        sellers: 1261
+    volume_usd:
+      m5: '4390.5450786651'
+      m15: '12193.1002726292'
+      m30: '19947.7779934122'
+      h1: '38074.0100975289'
+      h6: '272655.743689977'
+      h24: '1143031.00149198'
+    reserve_in_usd: '158859.8023'
+  relationships:
+    base_token:
+      data:
+        id: solana_CdtV6PREwJDWgApj4YB4x5Kmwo3mbNuWMdkEXqyypump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_E61pEDMEwf8iUHFhmGn3Wcj5P32DPjKDgo1UNjjaNrg1
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00000900399242027791352938024418072241166892926'
+    base_token_price_native_currency: '0.0000000442774236174852'
+    quote_token_price_usd: '203.354027507649107087704357'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00000004427742362'
+    quote_token_price_base_token: '22584873.244637'
+    address: E61pEDMEwf8iUHFhmGn3Wcj5P32DPjKDgo1UNjjaNrg1
+    name: CHONKY / SOL
+    pool_created_at: '2023-11-28T03:10:06Z'
+    fdv_usd: '4497045.63812605'
+    market_cap_usd: '4515555.60056281'
+    price_change_percentage:
+      m5: '0.189'
+      m15: '-3.543'
+      m30: '-3.66'
+      h1: '-6.69'
+      h6: '-16.297'
+      h24: '20.945'
+    transactions:
+      m5:
+        buys: 8
+        sells: 4
+        buyers: 7
+        sellers: 3
+      m15:
+        buys: 32
+        sells: 11
+        buyers: 20
+        sellers: 5
+      m30:
+        buys: 41
+        sells: 16
+        buyers: 27
+        sellers: 6
+      h1:
+        buys: 70
+        sells: 28
+        buyers: 37
+        sellers: 10
+      h6:
+        buys: 333
+        sells: 197
+        buyers: 136
+        sellers: 97
+      h24:
+        buys: 2267
+        sells: 2041
+        buyers: 589
+        sellers: 475
+    volume_usd:
+      m5: '695.8520722483'
+      m15: '7144.9786016403'
+      m30: '7492.5697284097'
+      h1: '13293.7145912001'
+      h6: '60756.6820082832'
+      h24: '962861.930475342'
+    reserve_in_usd: '709196.2762'
+  relationships:
+    base_token:
+      data:
+        id: solana_H7ed7UgcLp3ax4X1CQ5WuWDn6d1pprfMMYiv5ejwLWWU
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_9n3dSLrERZQp95dHXywft7xV8D8xnGFLaUHtEhQVaXaC
+  type: pool
+  attributes:
+    base_token_price_usd: '0.1892044293653821886755523282541496482099697305'
+    base_token_price_native_currency: '0.00092924147174667'
+    quote_token_price_usd: '203.293460266592370809216971485'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0009292414717'
+    quote_token_price_base_token: '1076.146545763'
+    address: 9n3dSLrERZQp95dHXywft7xV8D8xnGFLaUHtEhQVaXaC
+    name: PYTH / SOL 0.25%
+    pool_created_at: '2024-02-08T02:04:35Z'
+    fdv_usd: '1892041378.33403'
+    market_cap_usd: '1085202282.834'
+    price_change_percentage:
+      m5: '0'
+      m15: '0.45'
+      m30: '0.263'
+      h1: '0.569'
+      h6: '-4.397'
+      h24: '-5.123'
+    transactions:
+      m5:
+        buys: 1
+        sells: 0
+        buyers: 1
+        sellers: 0
+      m15:
+        buys: 6
+        sells: 0
+        buyers: 5
+        sellers: 0
+      m30:
+        buys: 9
+        sells: 2
+        buyers: 6
+        sellers: 2
+      h1:
+        buys: 26
+        sells: 15
+        buyers: 12
+        sellers: 7
+      h6:
+        buys: 177
+        sells: 296
+        buyers: 53
+        sellers: 31
+      h24:
+        buys: 2022
+        sells: 1996
+        buyers: 224
+        sellers: 163
+    volume_usd:
+      m5: '2004.6810993512'
+      m15: '3461.8873904859'
+      m30: '4294.6205802102'
+      h1: '23783.9862829846'
+      h6: '160294.501541123'
+      h24: '2176747.45827557'
+    reserve_in_usd: '413180.9459'
+  relationships:
+    base_token:
+      data:
+        id: solana_HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium-clmm
+        type: dex
+- id: solana_9fXwEK9o8QDGjQiHvL9oAcmnutvTpzXDkj4xXgSXMYoC
+  type: pool
+  attributes:
+    base_token_price_usd: '0.0000508425637628271281220608228715453370566372750984117831249603408'
+    base_token_price_native_currency: '0.000000229675443184539'
+    quote_token_price_usd: '203.625768103530238705165929803701674022273325584'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0000002296754432'
+    quote_token_price_base_token: '4353970.04631672'
+    address: 9fXwEK9o8QDGjQiHvL9oAcmnutvTpzXDkj4xXgSXMYoC
+    name: USA / SOL
+    pool_created_at: '2025-08-30T10:22:35Z'
+    fdv_usd: '50841.8127513811'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '0.127'
+      m15: '1.312'
+      m30: '1.11'
+      h1: '5.127'
+      h6: '2.427'
+      h24: '-47.337'
+    transactions:
+      m5:
+        buys: 2
+        sells: 1
+        buyers: 2
+        sellers: 1
+      m15:
+        buys: 5
+        sells: 3
+        buyers: 3
+        sellers: 2
+      m30:
+        buys: 10
+        sells: 10
+        buyers: 5
+        sellers: 7
+      h1:
+        buys: 17
+        sells: 21
+        buyers: 7
+        sellers: 15
+      h6:
+        buys: 133
+        sells: 164
+        buyers: 87
+        sellers: 109
+      h24:
+        buys: 6597
+        sells: 5421
+        buyers: 2720
+        sellers: 2472
+    volume_usd:
+      m5: '26.0002720641'
+      m15: '202.6405281823'
+      m30: '448.208003667'
+      h1: '1456.0574903756'
+      h6: '16054.5827240661'
+      h24: '1125399.03314948'
+    reserve_in_usd: '48776.4157'
+  relationships:
+    base_token:
+      data:
+        id: solana_1cjhXP9vXGMjpypmQKy8RNVdXWFpVZLVtUbkjWzJUSA
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_62Ct2np1tDz92R9CBfKPYteAth22JS4VzXHxHDBv8154
+  type: pool
+  attributes:
+    base_token_price_usd: '0.002523728804027604619982084568999886749373298067703796851929142'
+    base_token_price_native_currency: '0.0000118880381897283'
+    quote_token_price_usd: '203.57095344962566948890841968705504114300273526'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00001188803819'
+    quote_token_price_base_token: '84118.1685354979'
+    address: 62Ct2np1tDz92R9CBfKPYteAth22JS4VzXHxHDBv8154
+    name: RECC / SOL
+    pool_created_at: '2025-07-17T19:44:19Z'
+    fdv_usd: '2511096.61730703'
+    market_cap_usd: '2162423.94587852'
+    price_change_percentage:
+      m5: '0'
+      m15: '0'
+      m30: '4.291'
+      h1: '4.479'
+      h6: '12.413'
+      h24: '16.203'
+    transactions:
+      m5:
+        buys: 1
+        sells: 0
+        buyers: 1
+        sellers: 0
+      m15:
+        buys: 1
+        sells: 0
+        buyers: 1
+        sellers: 0
+      m30:
+        buys: 2
+        sells: 5
+        buyers: 2
+        sellers: 5
+      h1:
+        buys: 10
+        sells: 13
+        buyers: 8
+        sellers: 9
+      h6:
+        buys: 45
+        sells: 46
+        buyers: 34
+        sellers: 30
+      h24:
+        buys: 195
+        sells: 196
+        buyers: 116
+        sellers: 88
+    volume_usd:
+      m5: '346.0706208644'
+      m15: '346.0706208644'
+      m30: '1609.651035005'
+      h1: '7195.2346502753'
+      h6: '32293.8865727628'
+      h24: '124726.987713258'
+    reserve_in_usd: '376857.4338'
+  relationships:
+    base_token:
+      data:
+        id: solana_3SkjMkrpkqngCCMd3sVU2EuKMVRLTfHEykbzTyrVwBLV
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: meteora-damm-v2
+        type: dex
+- id: solana_EPVwQEJCnenVSNYECMA2955BGTqJk2ptXuggrvtiFFG2
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00355744939125974305665658800040104824188099393140643181311728204'
+    base_token_price_native_currency: '0.0000174579201414976'
+    quote_token_price_usd: '203.606516525901199525242452703790409550023798716'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00001745792014'
+    quote_token_price_base_token: '57280.591954536'
+    address: EPVwQEJCnenVSNYECMA2955BGTqJk2ptXuggrvtiFFG2
+    name: MOMO / SOL
+    pool_created_at: '2025-07-07T21:43:53Z'
+    fdv_usd: '3538387.99573987'
+    market_cap_usd: '3535351.8236838'
+    price_change_percentage:
+      m5: '0.877'
+      m15: '1.928'
+      m30: '0.509'
+      h1: '-2.333'
+      h6: '0.652'
+      h24: '-3.402'
+    transactions:
+      m5:
+        buys: 4
+        sells: 1
+        buyers: 3
+        sellers: 1
+      m15:
+        buys: 21
+        sells: 4
+        buyers: 9
+        sellers: 4
+      m30:
+        buys: 36
+        sells: 12
+        buyers: 15
+        sellers: 10
+      h1:
+        buys: 54
+        sells: 20
+        buyers: 20
+        sellers: 17
+      h6:
+        buys: 261
+        sells: 199
+        buyers: 140
+        sellers: 124
+      h24:
+        buys: 954
+        sells: 729
+        buyers: 443
+        sellers: 370
+    volume_usd:
+      m5: '359.0425991932'
+      m15: '1678.0228616317'
+      m30: '2845.4031469544'
+      h1: '5524.1586102096'
+      h6: '88846.7963411798'
+      h24: '297682.054916009'
+    reserve_in_usd: '330980.5553'
+  relationships:
+    base_token:
+      data:
+        id: solana_G4zwEA9NSd3nMBbEj31MMPq2853Brx2oGsKzex3ebonk
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_HeWwSkwr2m6Y1n3fefjfsVWDDvcb1E3e3FiRBB67VuQN
+  type: pool
+  attributes:
+    base_token_price_usd: '0.0000321677544775442132225746857308717388575352013968642972067165824'
+    base_token_price_native_currency: '0.000000157026907623552'
+    quote_token_price_usd: '203.625768103530238705165929803701674022273325584'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0000001570269076'
+    quote_token_price_base_token: '6368335.30720319'
+    address: HeWwSkwr2m6Y1n3fefjfsVWDDvcb1E3e3FiRBB67VuQN
+    name: YUNO / SOL
+    pool_created_at: '2025-08-29T17:21:37Z'
+    fdv_usd: '32165.0771657815'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '0.327'
+      m15: '3.316'
+      m30: '4.817'
+      h1: '-8.716'
+      h6: '-43.165'
+      h24: '-87.068'
+    transactions:
+      m5:
+        buys: 2
+        sells: 1
+        buyers: 1
+        sellers: 1
+      m15:
+        buys: 7
+        sells: 4
+        buyers: 4
+        sellers: 4
+      m30:
+        buys: 16
+        sells: 10
+        buyers: 10
+        sellers: 10
+      h1:
+        buys: 28
+        sells: 29
+        buyers: 20
+        sellers: 28
+      h6:
+        buys: 253
+        sells: 284
+        buyers: 133
+        sellers: 219
+      h24:
+        buys: 12992
+        sells: 11555
+        buyers: 5535
+        sellers: 5768
+    volume_usd:
+      m5: '27.4698193566'
+      m15: '313.8578597118'
+      m30: '572.6714580131'
+      h1: '3009.5902143142'
+      h6: '37295.4437653553'
+      h24: '1968005.43903953'
+    reserve_in_usd: '24663.5602'
+  relationships:
+    base_token:
+      data:
+        id: solana_DorTLuLFS52WwK9xnhbkKQpCGQNKUgLgaJ98LVu1pump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_93Amy3yTxBiUBEbrABkbtYgbmw9MqZHmS9nUcE2x3z5
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00563890976249149903266103181055917953894943'
+    base_token_price_native_currency: '0.0000276012004862839'
+    quote_token_price_usd: '203.354027507649107087704357'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00002760120049'
+    quote_token_price_base_token: '36230.3081888391'
+    address: 93Amy3yTxBiUBEbrABkbtYgbmw9MqZHmS9nUcE2x3z5
+    name: BABYSOL / SOL
+    pool_created_at: '2025-08-22T17:31:03Z'
+    fdv_usd: '5638909.762'
+    market_cap_usd: '5627453.208'
+    price_change_percentage:
+      m5: '-0.102'
+      m15: '0.266'
+      m30: '-0.586'
+      h1: '0.074'
+      h6: '-69.926'
+      h24: '-88.839'
+    transactions:
+      m5:
+        buys: 8
+        sells: 11
+        buyers: 8
+        sellers: 11
+      m15:
+        buys: 22
+        sells: 32
+        buyers: 22
+        sellers: 25
+      m30:
+        buys: 51
+        sells: 68
+        buyers: 48
+        sellers: 47
+      h1:
+        buys: 97
+        sells: 133
+        buyers: 93
+        sellers: 66
+      h6:
+        buys: 593
+        sells: 2811
+        buyers: 558
+        sellers: 2113
+      h24:
+        buys: 3764
+        sells: 7188
+        buyers: 3607
+        sellers: 3596
+    volume_usd:
+      m5: '2921.4848844808'
+      m15: '8866.9088098805'
+      m30: '20271.8458321953'
+      h1: '38774.5240943734'
+      h6: '663402.949737404'
+      h24: '7714679.13858943'
+    reserve_in_usd: '205781.1088'
+  relationships:
+    base_token:
+      data:
+        id: solana_6poxEi6sR7o8NSVY615pK7nL73drbHXa1Y5EGZFGFm8p
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium-clmm
+        type: dex
+- id: solana_7K116f1Tjvj8cvPdPJNYMFgr4HUsRVK2j1JrXg9jDEhh
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00034453792550690148362738359376505902594239307557523289701959288'
+    base_token_price_native_currency: '0.00000168505045415156'
+    quote_token_price_usd: '203.57095344962566948890841968705504114300273526'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000001685050454'
+    quote_token_price_base_token: '593454.040225466'
+    address: 7K116f1Tjvj8cvPdPJNYMFgr4HUsRVK2j1JrXg9jDEhh
+    name: COLOURS / SOL
+    pool_created_at: '2025-08-26T07:48:06Z'
+    fdv_usd: '344508.804095255'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '3.114'
+      m15: '2.784'
+      m30: '-9.42'
+      h1: '-7.048'
+      h6: '-40.95'
+      h24: '139.676'
+    transactions:
+      m5:
+        buys: 6
+        sells: 1
+        buyers: 5
+        sellers: 1
+      m15:
+        buys: 22
+        sells: 5
+        buyers: 18
+        sellers: 5
+      m30:
+        buys: 27
+        sells: 12
+        buyers: 22
+        sellers: 11
+      h1:
+        buys: 45
+        sells: 19
+        buyers: 37
+        sellers: 18
+      h6:
+        buys: 259
+        sells: 205
+        buyers: 147
+        sellers: 141
+      h24:
+        buys: 3067
+        sells: 2263
+        buyers: 1131
+        sellers: 1040
+    volume_usd:
+      m5: '717.588669733'
+      m15: '3339.9429620107'
+      m30: '6268.586290308'
+      h1: '13534.168406653'
+      h6: '87143.1837574496'
+      h24: '972069.349770027'
+    reserve_in_usd: '98105.4823'
+  relationships:
+    base_token:
+      data:
+        id: solana_7ES2bLatqiXAb1bKUGN24av6dSPgRNdWUwPe3SgEBAGS
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: meteora-damm-v2
+        type: dex
+- id: solana_6HfaJiUuTXFZEfmdkQSNbvfe6i95Nh2wUVJ5dWMf7gtw
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00597883082263814733890725064063102933949729'
+    base_token_price_native_currency: '0.0000293594015224576'
+    quote_token_price_usd: '203.354027507649107087704357'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00002935940152'
+    quote_token_price_base_token: '34060.6398'
+    address: 6HfaJiUuTXFZEfmdkQSNbvfe6i95Nh2wUVJ5dWMf7gtw
+    name: retire / SOL
+    pool_created_at: '2024-10-14T00:04:28Z'
+    fdv_usd: '5977784.94204792'
+    market_cap_usd: '6218894.85914631'
+    price_change_percentage:
+      m5: '-3.877'
+      m15: '-5.358'
+      m30: '-3.033'
+      h1: '0.179'
+      h6: '0.674'
+      h24: '21.181'
+    transactions:
+      m5:
+        buys: 20
+        sells: 5
+        buyers: 14
+        sellers: 5
+      m15:
+        buys: 25
+        sells: 11
+        buyers: 19
+        sellers: 9
+      m30:
+        buys: 40
+        sells: 46
+        buyers: 29
+        sellers: 32
+      h1:
+        buys: 80
+        sells: 93
+        buyers: 45
+        sellers: 60
+      h6:
+        buys: 383
+        sells: 363
+        buyers: 246
+        sellers: 237
+      h24:
+        buys: 1724
+        sells: 1684
+        buyers: 797
+        sellers: 674
+    volume_usd:
+      m5: '12947.5499876862'
+      m15: '18277.6076034121'
+      m30: '28922.3189546333'
+      h1: '59563.0984191549'
+      h6: '188035.785855972'
+      h24: '946750.962074367'
+    reserve_in_usd: '954712.9591'
+  relationships:
+    base_token:
+      data:
+        id: solana_zGh48JtNHVBb5evgoZLXwgPD2Qu4MhkWdJLGDAupump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
+- id: solana_7FpPLS7wyfi3Cd84TmfjacCaiqMHKoom546ozFS21wzr
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00027146911674360441920446107586465973130344098489535061900205208'
+    base_token_price_native_currency: '0.00000133187388854648'
+    quote_token_price_usd: '203.625768103530238705165929803701674022273325584'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000001331873889'
+    quote_token_price_base_token: '750821.837262186'
+    address: 7FpPLS7wyfi3Cd84TmfjacCaiqMHKoom546ozFS21wzr
+    name: jobless / SOL
+    pool_created_at: '2025-08-25T13:39:00Z'
+    fdv_usd: '271441.362697981'
+    market_cap_usd: '270971.397450426'
+    price_change_percentage:
+      m5: '0.173'
+      m15: '-3.094'
+      m30: '-2.738'
+      h1: '-9.286'
+      h6: '-4.979'
+      h24: '7.344'
+    transactions:
+      m5:
+        buys: 3
+        sells: 1
+        buyers: 3
+        sellers: 1
+      m15:
+        buys: 6
+        sells: 6
+        buyers: 5
+        sellers: 6
+      m30:
+        buys: 17
+        sells: 7
+        buyers: 13
+        sellers: 7
+      h1:
+        buys: 36
+        sells: 15
+        buyers: 17
+        sellers: 14
+      h6:
+        buys: 229
+        sells: 179
+        buyers: 107
+        sellers: 110
+      h24:
+        buys: 1292
+        sells: 1165
+        buyers: 508
+        sellers: 497
+    volume_usd:
+      m5: '320.9212545934'
+      m15: '1454.4909558382'
+      m30: '1732.4042690828'
+      h1: '3215.2604404835'
+      h6: '37122.1663983414'
+      h24: '309604.770680937'
+    reserve_in_usd: '81126.7157'
+  relationships:
+    base_token:
+      data:
+        id: solana_CXbypcjnbV7A5b6XqfkUCUkLiD3czHXoxAsWBYa4pump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_8nkp91iCWUzAkcetYV8De48nLp31cyxu92CWa3yif4SB
+  type: pool
+  attributes:
+    base_token_price_usd: '0.000357277856078433328611603797153035349585104045210788493269436647'
+    base_token_price_native_currency: '0.00000176346025627961'
+    quote_token_price_usd: '203.571807192273280398509823530828812516452583771'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000001763460256'
+    quote_token_price_base_token: '567066.933569408'
+    address: 8nkp91iCWUzAkcetYV8De48nLp31cyxu92CWa3yif4SB
+    name: MARTIN / SOL
+    pool_created_at: '2025-08-28T01:30:08Z'
+    fdv_usd: '357268.23081834'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '0.7'
+      m15: '-2.18'
+      m30: '-2.169'
+      h1: '2.769'
+      h6: '-16.628'
+      h24: '-32.539'
+    transactions:
+      m5:
+        buys: 4
+        sells: 2
+        buyers: 4
+        sellers: 2
+      m15:
+        buys: 8
+        sells: 7
+        buyers: 7
+        sellers: 7
+      m30:
+        buys: 27
+        sells: 26
+        buyers: 23
+        sellers: 20
+      h1:
+        buys: 67
+        sells: 54
+        buyers: 51
+        sellers: 38
+      h6:
+        buys: 561
+        sells: 489
+        buyers: 303
+        sellers: 294
+      h24:
+        buys: 3309
+        sells: 2828
+        buyers: 1212
+        sellers: 1318
+    volume_usd:
+      m5: '426.4832026109'
+      m15: '1532.6494823256'
+      m30: '6461.8120479884'
+      h1: '11844.0956865625'
+      h6: '121117.255440984'
+      h24: '724308.03449128'
+    reserve_in_usd: '94747.636'
+  relationships:
+    base_token:
+      data:
+        id: solana_BMwEAXDkTPsqdGcVjXKSTwYoRtSrX99hk2qvc9pZpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_C9U2Ksk6KKWvLEeo5yUQ7Xu46X7NzeBJtd9PBfuXaUSM
+  type: pool
+  attributes:
+    base_token_price_usd: '0.794789361533859276013274354268451831449508'
+    base_token_price_native_currency: '0.00389343110531771'
+    quote_token_price_usd: '203.354027507649107087704357'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.003893431105'
+    quote_token_price_base_token: '256.842865059'
+    address: C9U2Ksk6KKWvLEeo5yUQ7Xu46X7NzeBJtd9PBfuXaUSM
+    name: Fartcoin / SOL
+    pool_created_at: '2024-11-05T15:30:00Z'
+    fdv_usd: '794775868.501922'
+    market_cap_usd: '791616612.111928'
+    price_change_percentage:
+      m5: '0.027'
+      m15: '0.29'
+      m30: '0.285'
+      h1: '0.062'
+      h6: '-0.11'
+      h24: '0.406'
+    transactions:
+      m5:
+        buys: 4
+        sells: 0
+        buyers: 3
+        sellers: 0
+      m15:
+        buys: 4
+        sells: 19
+        buyers: 3
+        sellers: 5
+      m30:
+        buys: 25
+        sells: 20
+        buyers: 7
+        sellers: 6
+      h1:
+        buys: 67
+        sells: 22
+        buyers: 13
+        sellers: 7
+      h6:
+        buys: 314
+        sells: 481
+        buyers: 55
+        sellers: 120
+      h24:
+        buys: 2166
+        sells: 2053
+        buyers: 334
+        sellers: 353
+    volume_usd:
+      m5: '12442.4935298505'
+      m15: '61427.49559082'
+      m30: '115015.86001555'
+      h1: '305926.014508068'
+      h6: '1278540.01780694'
+      h24: '5305790.61481137'
+    reserve_in_usd: '5490167.2679'
+  relationships:
+    base_token:
+      data:
+        id: solana_9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: orca
+        type: dex
+- id: solana_6M7Jf1h22ZgSeCSSk3YLJKeAkWRfy6LJv1HFfUPqa3PS
+  type: pool
+  attributes:
+    base_token_price_usd: '0.01144864706893988210138666104776993020816300122336756369011144828'
+    base_token_price_native_currency: '0.0000560027498473609'
+    quote_token_price_usd: '203.571647337517407029163220288207021760598955204'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00005600274985'
+    quote_token_price_base_token: '17856.2660356065'
+    address: 6M7Jf1h22ZgSeCSSk3YLJKeAkWRfy6LJv1HFfUPqa3PS
+    name: DJI6930 / SOL
+    pool_created_at: '2025-06-06T14:16:53Z'
+    fdv_usd: '11448059.5521044'
+    market_cap_usd: '11438827.9758717'
+    price_change_percentage:
+      m5: '-0.221'
+      m15: '1.009'
+      m30: '0.524'
+      h1: '0.115'
+      h6: '0.934'
+      h24: '-7.502'
+    transactions:
+      m5:
+        buys: 2
+        sells: 1
+        buyers: 2
+        sellers: 1
+      m15:
+        buys: 8
+        sells: 2
+        buyers: 6
+        sellers: 2
+      m30:
+        buys: 8
+        sells: 4
+        buyers: 6
+        sellers: 4
+      h1:
+        buys: 23
+        sells: 14
+        buyers: 18
+        sellers: 13
+      h6:
+        buys: 167
+        sells: 127
+        buyers: 122
+        sellers: 91
+      h24:
+        buys: 1120
+        sells: 862
+        buyers: 569
+        sellers: 393
+    volume_usd:
+      m5: '257.5675107685'
+      m15: '977.5465499202'
+      m30: '1689.4985918845'
+      h1: '4730.1387324662'
+      h6: '63852.8389370105'
+      h24: '391488.330890573'
+    reserve_in_usd: '622437.6108'
+  relationships:
+    base_token:
+      data:
+        id: solana_DQnkBM4eYYMnVE8Qy2K3BB7uts1fh2EwBVktEz6jpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_6eGhaAmcMJGUWgTxKDHY3opNmdXDZKxgbKt3P2uNR2m8
+  type: pool
+  attributes:
+    base_token_price_usd: '0.0001605083509585976926824096967231456229666307536362518431280650122'
+    base_token_price_native_currency: '0.000000793085065907508'
+    quote_token_price_usd: '203.729965674892145104042323864322307289337982222'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.0000007930850659'
+    quote_token_price_base_token: '1260898.79003802'
+    address: 6eGhaAmcMJGUWgTxKDHY3opNmdXDZKxgbKt3P2uNR2m8
+    name: FLYY / SOL
+    pool_created_at: '2025-08-29T21:00:34Z'
+    fdv_usd: '160507.443592673'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '-4.551'
+      m15: '-8.042'
+      m30: '-12.662'
+      h1: '-6.904'
+      h6: '-46.411'
+      h24: '-52.912'
+    transactions:
+      m5:
+        buys: 2
+        sells: 4
+        buyers: 2
+        sellers: 4
+      m15:
+        buys: 6
+        sells: 8
+        buyers: 6
+        sellers: 8
+      m30:
+        buys: 25
+        sells: 25
+        buyers: 23
+        sellers: 22
+      h1:
+        buys: 66
+        sells: 58
+        buyers: 52
+        sellers: 48
+      h6:
+        buys: 938
+        sells: 810
+        buyers: 377
+        sellers: 471
+      h24:
+        buys: 9254
+        sells: 7519
+        buyers: 2673
+        sellers: 2689
+    volume_usd:
+      m5: '784.314366544'
+      m15: '1654.0898094129'
+      m30: '6073.0789404949'
+      h1: '13177.9144360247'
+      h6: '199032.973920682'
+      h24: '1814389.02469184'
+    reserve_in_usd: '56743.0896'
+  relationships:
+    base_token:
+      data:
+        id: solana_5ScfchcMYjFDGa2fwNZ1Z8wd5wuK15YYRPf2RBoMpump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_HWsheL812jwxXAzA9Epv8WU1e9apKr6D3vy5EcFsVpJE
+  type: pool
+  attributes:
+    base_token_price_usd: '0.001363242023468549536318423300742426937713548832998014879755247837'
+    base_token_price_native_currency: '0.00000669478763222953'
+    quote_token_price_usd: '203.573385925168609700523058747075689420897319593'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.000006694787632'
+    quote_token_price_base_token: '149369.935976143'
+    address: HWsheL812jwxXAzA9Epv8WU1e9apKr6D3vy5EcFsVpJE
+    name: irlcoin / SOL
+    pool_created_at: '2025-08-27T21:21:27Z'
+    fdv_usd: '1363115.56781515'
+    market_cap_usd: '1367455.575'
+    price_change_percentage:
+      m5: '1.912'
+      m15: '-5.154'
+      m30: '-2.614'
+      h1: '-7.77'
+      h6: '88.32'
+      h24: '222.784'
+    transactions:
+      m5:
+        buys: 10
+        sells: 9
+        buyers: 10
+        sellers: 9
+      m15:
+        buys: 31
+        sells: 36
+        buyers: 29
+        sellers: 31
+      m30:
+        buys: 65
+        sells: 88
+        buyers: 51
+        sellers: 55
+      h1:
+        buys: 127
+        sells: 156
+        buyers: 88
+        sellers: 103
+      h6:
+        buys: 1295
+        sells: 1131
+        buyers: 503
+        sellers: 535
+      h24:
+        buys: 2625
+        sells: 2223
+        buyers: 917
+        sellers: 895
+    volume_usd:
+      m5: '6911.6417126997'
+      m15: '14833.8455475001'
+      m30: '25290.2452967566'
+      h1: '45512.7502736095'
+      h6: '631091.943110927'
+      h24: '1054887.44324928'
+    reserve_in_usd: '167461.3256'
+  relationships:
+    base_token:
+      data:
+        id: solana_FwZxfG6WHcAAJD5ShYZZQNQCNgtrw2oniQhoDXR5pump
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: pumpswap
+        type: dex
+- id: solana_E9oGC72mZWYqmzR5ggB9DAoGyRssR3uhFWHG1L75RZve
+  type: pool
+  attributes:
+    base_token_price_usd: '0.00786785457785045178923151978467181961885342994916485438533309956'
+    base_token_price_native_currency: '0.0000388316527547243'
+    quote_token_price_usd: '203.791107207559095344796477336939860254845006822'
+    quote_token_price_native_currency: '1.0'
+    base_token_price_quote_token: '0.00003883165275'
+    quote_token_price_base_token: '25752.1874311244'
+    address: E9oGC72mZWYqmzR5ggB9DAoGyRssR3uhFWHG1L75RZve
+    name: 67 / SOL
+    pool_created_at: '2025-07-10T18:48:29Z'
+    fdv_usd: '7910359.81416691'
+    market_cap_usd: null
+    price_change_percentage:
+      m5: '1.828'
+      m15: '8.491'
+      m30: '5.781'
+      h1: '3.788'
+      h6: '15.585'
+      h24: '41.317'
+    transactions:
+      m5:
+        buys: 12
+        sells: 15
+        buyers: 10
+        sellers: 11
+      m15:
+        buys: 54
+        sells: 65
+        buyers: 37
+        sellers: 46
+      m30:
+        buys: 104
+        sells: 89
+        buyers: 77
+        sellers: 63
+      h1:
+        buys: 210
+        sells: 177
+        buyers: 140
+        sellers: 98
+      h6:
+        buys: 732
+        sells: 692
+        buyers: 418
+        sellers: 385
+      h24:
+        buys: 2847
+        sells: 2778
+        buyers: 929
+        sellers: 956
+    volume_usd:
+      m5: '1849.3614429306'
+      m15: '14880.7689946844'
+      m30: '25953.1822391853'
+      h1: '82293.1527438733'
+      h6: '397639.949596429'
+      h24: '1045349.17787513'
+    reserve_in_usd: '500800.899'
+  relationships:
+    base_token:
+      data:
+        id: solana_76rTxzztXjJe7AUaBi7jQ5J61MFgpQgB4Cc934sWbonk
+        type: token
+    quote_token:
+      data:
+        id: solana_So11111111111111111111111111111111111111112
+        type: token
+    dex:
+      data:
+        id: raydium
+        type: dex
